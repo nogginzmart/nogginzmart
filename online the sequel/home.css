@@ -892,6 +892,8 @@ progress::-moz-progress-bar {
   padding: 0.5em;
   background-color: #2b2724;
   border: 1px solid rgb(0, 0, 0);
+  max-width: 250px;
+  text-wrap: wrap;
 }
 #statuscafe-username {
   margin-bottom: 0.5em;
