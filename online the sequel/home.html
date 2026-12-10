@@ -71,98 +71,6 @@
           </div>
         <audio id="music" src=""></audio>
       </div>
-
-<!-- Floating Chat Window -->
-<button id="chat-toggle">Open Chat</button>
-
-<!-- CHAT POPUP -->
-<div id="chat-window">
-  <div id="chat-header">
-    <span>what are the other patrons talking about?</span>
-    <button id="chat-close" aria-label="Close chat">×</button>
-  </div>
-
-<iframe
-  id="chat"
-  src="https://nogginzmart-aisles.divcord.gg/embed/general"
-  title="Divcord Chat">
-</iframe>
-<script src="https://divcord.gg/embed.js"></script>
-
-<script>
-  
-const chatFrame = document.getElementById("chat");
-const bridge = Divcord.connect(chatFrame);
-
-bridge.ready.then(function () {
-  return bridge.setTheme("frutiger-aero");
-}).then(function () {
-  return bridge.setCSS(`
-    /* BACKGROUND IMAGE */
-    #body.embed {
-      background-image: url("https://nogginzmart.discount/catbox%20aint%20working/homepage/chatbackground.jpg") !important;
-      background-size: cover !important;
-      background-position: center !important;
-      background-repeat: no-repeat !important;
-      background-attachment: fixed !important;
-    }
-
-    /* PIXELIFY SANS FONT */
-    @import url('https://nogginzmart.discount/catbox%20aint%20working/Pixelify_Sans/static/PixelifySans-Regular.ttf');
-
-    * {
-      font-family: 'Pixelify Sans', sans-serif !important;
-    }
-
-    /* TOP PANEL */
-    #embed-bar {
-      background-color: rgba(46, 46, 39, 0.80) !important;
-      backdrop-filter: blur(5px);
-      font-family: 'Pixelify Sans', sans-serif !important;
-    }
-
-    /* BOTTOM PANEL */
-    #embed-footer,
-    #embed-input,
-    #embed-form {
-      background-color: rgba(46, 46, 39, 0.80) !important;
-      backdrop-filter: blur(5px);
-    }
-
-    /* MESSAGE BOXES */
-    .message,
-    .message-content,
-    [class*="message"] {
-      background-color: rgba(46, 46, 39, 0.65) !important;
-      backdrop-filter: blur(3px);
-      font-family: 'Pixelify Sans', sans-serif !important;
-      font-style: white !important;
-    }
-
-    /* INPUT BOX */
-    textarea,
-    input {
-      background-color: black !important;
-      font-family: 'Pixelify Sans', sans-serif !important;
-    }
-  `, { reset: false });
-});
-</script>
-</div>
-  <script>
-  const chatToggle = document.getElementById("chat-toggle");
-  const chatWindow = document.getElementById("chat-window");
-  const chatClose = document.getElementById("chat-close");
-
-  chatToggle.addEventListener("click", () => {
-    chatWindow.classList.toggle("open");
-  });
-
-  chatClose.addEventListener("click", () => {
-    chatWindow.classList.remove("open");
-  });
-</script>
-</div>
     <div class="container">
       <header>
         <center>
@@ -1733,28 +1641,12 @@ bridge.ready.then(function () {
                           </div>
                         </div>
                         <div class="column">
-                          <div class="microblog">
-                            <h1>
-                                <img
-                                    src="https://nogginzmart.discount/catbox%20aint%20working/homepage/microblog.webp"
-                                />
-                                MICROBLOG
-                                <img
-                                    src="https://nogginzmart.discount/catbox%20aint%20working/homepage/microblog.webp"
-                                />
-                            </h1>
-                            <div class="content">
-                                <center>
-                                    <h1>12/09/2026</h1>
-                                </center>
-                                <p>
-                                    Wanted to try a micro blog since bigger blog posts take so much time & depending on the time of the year the LAST thing I want to do is write & proof read a giant piece.<br><br>
-                                    Plus with me trying to move to a different chat box, I only ever used Chattable AS a...super micro blog, anyway--so maybe this change is for the better!<br><br>
-                                    Plus you guys will hear from me more often rather than just some little blurb periodically on the Chattable or Status Cafe! I'd rather not use the feed for EVERYTHING so I'd like to keep personal updates on here!<br><br>
-                                    Anyway, time to keep workshopping this so it can be just right! I still gotta do the CSS & the toggle for the Divcord afterall.
-                                </p>
-                            </div>
-                          </div>
+                          <iframe
+                            src="https://iframe.chat/embed?chat=nogginzmartscoolchat"
+                            id="chattable"
+                            width="370px;"
+                            height="500px;"
+                          ></iframe>
                         </div>
                         <div class="column">
                           <div class="box4" style="overflow-y: scroll">
@@ -3092,7 +2984,7 @@ bridge.ready.then(function () {
                       </div>
                     </section>
 
-                   <section class="full">
+                    <section class="full">
                       <div class="box6">
                         <div class="box6header">
                           <center>
