@@ -3,9 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="nogginzmart - blog">
-    <meta property="og:description" content="peak journalism--keep up with the webmasters weird life">
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="nogginzmart - blog" />
+    <meta
+      property="og:description"
+      content="peak journalism--keep up with the webmasters weird life"
+    />
     <title>nogginzmart's blog</title>
     <meta name="nogginzmart" content="lee" />
     <meta
@@ -22,7 +25,7 @@
     <div class="crt"></div>
   </head>
   <body>
-             <div id="musicplayer">
+    <div id="musicplayer">
       <table class="controls">
         <tr>
           <td>
@@ -58,19 +61,19 @@
       <div class="seeking">
         <div class="current-time">00:00</div>
 
-          <input
-            type="range"
-            min="1"
-            max="100"
-            value="0"
-            class="seek_slider"
-            onchange="seekTo()"
-          />
+        <input
+          type="range"
+          min="1"
+          max="100"
+          value="0"
+          class="seek_slider"
+          onchange="seekTo()"
+        />
 
-          <div class="total-duration">0:00</div>
-          </div>
-        <audio id="music" src=""></audio>
+        <div class="total-duration">0:00</div>
       </div>
+      <audio id="music" src=""></audio>
+    </div>
     <!--keep everything inside a container so we can change the layout for mobile easily-->
     <div id="container">
       <aside id="sidebar">
@@ -85,7 +88,8 @@
                   title="welcome to my blog! click on the 'intro' tag for an intro to my blog!"
                 />
                 <span class="tooltip-text" style="bottom: -50%">
-                  welcome to my blog! <br>click on the 'intro' tag<br> for an intro to my blog!
+                  welcome to my blog! <br />click on the 'intro' tag<br />
+                  for an intro to my blog!
                 </span>
               </div>
             </a>
@@ -106,37 +110,37 @@
             <div id="bio">
               <p>NAME: lee</p>
               <p>PRONOUNS: they/them</p>
-              <p>AGE: 21</p>
+              <p>AGE: 22</p>
               <p>BIRTHDAY: 12/17</p>
               <center>
-              <p>
-                <img
-                  src="https://nogginzmart.neocities.org/catbox%20aint%20working/blog/lesbian.webp"
-                  title="lesbian"
-                  style="width: 50px"
-                  height:20px;
-                /><img
-                  src="https://nogginzmart.neocities.org/catbox%20aint%20working/blog/demisexual.webp"
-                  title="demisexual"
-                  style="width: 50px"
-                  height:20px;
-                /><img
-                  src="https://nogginzmart.neocities.org/catbox%20aint%20working/blog/transginger.webp"
-                  title="transgender"
-                  style="width: 50px"
-                  height:20px;
-                /><img
-                  src="https://nogginzmart.neocities.org/catbox%20aint%20working/blog/nonbinary.webp"
-                  title="nonbinary"
-                  style="width: 50px"
-                  height:20px;
-                /><img
-                  src="https://nogginzmart.neocities.org/catbox%20aint%20working/blog/autistic.webp"
-                  title="neurodivergent/autistic"
-                  style="width:50px;"
-                  height:20px;
-                />
-              </p>
+                <p>
+                  <img
+                    src="https://nogginzmart.neocities.org/catbox%20aint%20working/blog/lesbian.webp"
+                    title="lesbian"
+                    style="width: 50px"
+                    height:20px;
+                  /><img
+                    src="https://nogginzmart.neocities.org/catbox%20aint%20working/blog/demisexual.webp"
+                    title="demisexual"
+                    style="width: 50px"
+                    height:20px;
+                  /><img
+                    src="https://nogginzmart.neocities.org/catbox%20aint%20working/blog/transginger.webp"
+                    title="transgender"
+                    style="width: 50px"
+                    height:20px;
+                  /><img
+                    src="https://nogginzmart.neocities.org/catbox%20aint%20working/blog/nonbinary.webp"
+                    title="nonbinary"
+                    style="width: 50px"
+                    height:20px;
+                  /><img
+                    src="https://nogginzmart.neocities.org/catbox%20aint%20working/blog/autistic.webp"
+                    title="neurodivergent/autistic"
+                    style="width: 50px"
+                    height:20px;
+                  />
+                </p>
               </center>
               <!--this is set up to link to your homepage-->
               <p>
@@ -173,7 +177,9 @@
               >
             </li>
             <li>
-              <a href="https://nogginzmart.neocities.org/community">COMMUNITY</a>
+              <a href="https://nogginzmart.neocities.org/community"
+                >COMMUNITY</a
+              >
             </li>
             <li>
               <a href="https://nogginzmart.neocities.org/site-map">SITE MAP</a>
@@ -183,21 +189,24 @@
 
         <!--i made it so the stamps section here only shows up on desktop-->
         <section id="stamps" class="center pc-only">
-            <!--swap this with your site button if you have one!-->
-            <div class="tooltip">
+          <!--swap this with your site button if you have one!-->
+          <div class="tooltip">
             <div class="sitebutton">
-          <input type="text" 
-            style="
-            visibility: hidden;" 
-            value="&lt;a href=&quot;https://nogginzmart.neocities.org/&quot;&gt;&lt;img src=&quot;https://nogginzmart.neocities.org/catbox%20aint%20working/mysitebutton.gif&quot;&gt;&lt;/a&gt;" id="myInput">
-          <img onclick="copyandpaste()" 
-            src="https://nogginzmart.neocities.org/catbox%20aint%20working/mysitebutton.gif"
-          >
-          <span class="tooltip-text">
-            click me to copy my code<br>to your clipboard!
-          </span>
-        </div>
-        </div>
+              <input
+                type="text"
+                style="visibility: hidden"
+                value='&lt;a href="https://nogginzmart.neocities.org/"&gt;&lt;img src="https://nogginzmart.neocities.org/catbox%20aint%20working/mysitebutton.gif"&gt;&lt;/a&gt;'
+                id="myInput"
+              />
+              <img
+                onclick="copyandpaste()"
+                src="https://nogginzmart.neocities.org/catbox%20aint%20working/mysitebutton.gif"
+              />
+              <span class="tooltip-text">
+                click me to copy my code<br />to your clipboard!
+              </span>
+            </div>
+          </div>
         </section>
 
         <!--feel free to remove the credit or put it somewhere else, i don't mind!-->
@@ -213,20 +222,19 @@
           <!--remove the "open" part to have this closed by default-->
           <details open>
             <!--i like to include a last updated date for this part-->
-            <summary>status <time>11/08/2026</time></summary>
+            <summary>status <time>12/17/2026</time></summary>
             <ul>
               <!--i don't think this is reeeally how you're supposed to use html lists, but we're just having fun here so it's ok-->
               <li>what are you doing?</li>
-              <li>
-                working & doing school stuff, mostly
-              </li>
+              <li>chilling, waiting for Christmas, & working 3 days a week!</li>
 
               <li>what are you listening to?</li>
-              <li>watching Lythero, Snapcube, & SaltyDKdan streams</li>
+              <li>watching Lythero & SaltyDKdan streams</li>
 
               <li>playing any video games?</li>
               <li>
-                modded Stardew Valley!
+                Modded Mario Kart 7, Dressmaker, & Modded Stardew Valley with a
+                friend!
               </li>
             </ul>
           </details>
@@ -294,8 +302,531 @@
         <!--BEGIN POSTING!!!!!!!!-->
 
         <!--each post should use the "article" element. set its class to "post", and add any tags that you use with spaces separating them. this is how it knows which posts to filter when you click the buttons above!-->
+        <article class="post personal work school latest-post">
+          <div class="post-header">
+            @lee-nogginzmart <time>12/17/2026, </time>
+          </div>
+          <h2>
+            <img
+              src="https://file.garden/anM3NRKssQGmKFsm/blog%20assets/tumblr_f4512fa33dcf1eff4fcce9d1fbc2db20_6d91fb31_75.webp"
+              width="30px"
+            />
+            Fall 2026 Semester Review
+            <img
+              src="https://file.garden/anM3NRKssQGmKFsm/blog%20assets/tumblr_f4512fa33dcf1eff4fcce9d1fbc2db20_6d91fb31_75.webp"
+              width="30px"
+            />
+          </h2>
+          <u><h3>I experience it so you don't have to</h3></u>
+          <p>
+            <img
+              src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
+              width="100%"
+            />
+            It's been...a while!<br />
+            I didn't intend to go this long without a blog post. I had drafted
+            things here & there but never got around to finalizing them to be
+            uploaded. I guess when things get in the way & motivation crashes &
+            burns you'll just have to let to people wait 6 months!
+          </p>
+          <p>
+            Not that I think you guys were particularly hurting for a blog post,
+            but I enjoy writing them, & for someone like me who considers their
+            life rather boring it makes me feel a little less insecure about it.
+          </p>
+          <p>
+            It's not like I've gone anywhere or anything--it actually wasn't too
+            bad keeping things updated through the semester. Considering this
+            one was incredibly busy for me between work & lecture, I got a lot
+            done without pushing schoolwork aside. Obviously it was nothing
+            monumental, but something is better than nothing!
+            <img
+              src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
+              width="100%"
+            />
+          </p>
+          <h3>
+            <img
+              src="https://file.garden/anM3NRKssQGmKFsm/blog%20assets/tumblr_91440e2b9e5d73148f4d66c16460f794_7e7c06e2_75.webp"
+              width="30px"
+            />
+            <u>Right before the start of the semester...</u>
+            <img
+              src="https://file.garden/anM3NRKssQGmKFsm/blog%20assets/tumblr_91440e2b9e5d73148f4d66c16460f794_7e7c06e2_75.webp"
+              width="30px"
+            />
+          </h3>
+          <p>
+            I got a PC! It's a prebuilt, so nothing particularly fancy, but I've
+            been wanting one for a good while!
+          </p>
+          <p>
+            It has been pretty shitty to NOW be in a good spot to get one & now
+            they're...even MORE expensive to invest in. After some help, thanks
+            <a href="https://bungle.online/"> Weeble</a>, I settled on one that
+            was competent enough to game on but was within my budget (had to be
+            below $1000--ended up spending about ~$800).
+          </p>
+          <p>
+            I bought the monitor at the beginning of the month, "borrowed" the
+            soundbar & keyboard from work, a wireless mouse from Walmart, &
+            eventually got the PC a tad later!
+          </p>
+          <p>
+            I also went with Linux rather than Windows! I had been wanting to
+            use Linux for a while but due to my degree (accounting) I needed
+            Microsoft desktop programs on my laptop--which was my primary
+            computer. Dual booting on it also wouldn't be the smartest since it
+            runs super slow & the ram is lackluster. SO I usually just use my
+            laptop when I go to work & class, then when I'm home I'm primarily
+            on my PC!
+          </p>
+          <p>
+            I've been loving it! Now it's definitely not been a flawless
+            journey--I've had shit happen when I've tried to update & just my
+            ass not being the most knowledgeable about how it all works, but I
+            believe I've been managing alright! I ended up going with Arch Linux
+            & despite the hiccups I don't think I'd ever go back to Windows
+            unless they got their ENTIRE act together (which is highly
+            unlikely).
+          </p>
+          <p>Here is a picture of my set up & my desktop!</p>
+          <img
+            src="https://file.garden/anM3NRKssQGmKFsm/blog%20assets/PXL_20261217_185516710.jpg"
+          />
+          <img
+            src="https://file.garden/anM3NRKssQGmKFsm/blog%20assets/Screenshot_20261217_125327.png"
+          />
+          <p>
+            It's nothing super fancy & I have to make due with what space I've
+            got, but it's functional & I'm super happy with it!
+          </p>
+          <p>
+            I also got a second monitor super recently from my dad! Though it's
+            in my bedroom at my folk's house--I don't have the space (as you can
+            see) for it & I'm going to wait till I move again in July to set it
+            up. He got one of those cool SUUUPER wide curved ones. It's
+            nauseating since I'm not used to looking at it but he gushed about
+            it showing it off so I'm super happy for him.
+            <img
+              src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
+              width="100%"
+            />
+          </p>
+          <h3>
+            <img
+              src="https://file.garden/anM3NRKssQGmKFsm/blog%20assets/tumblr_23816569497424551ca009c702adc771_3905016a_75.webp"
+              width="30px"
+            />
+            <u>The fall semester begins!!</u>
+            <img
+              src="https://file.garden/anM3NRKssQGmKFsm/blog%20assets/tumblr_23816569497424551ca009c702adc771_3905016a_75.webp"
+              width="30px"
+            />
+          </h3>
+          <p>
+            Relatively speaking I didn't have a particularly packed class load.
+            I made an EFFORT to TRY & not overload myself this semester (which
+            ended up being such a wolf in sheep's clothing). I ended up with 12
+            credit hours, which is the minimum to be considered full time. I was
+            retaking Principles of Accounting 2 since I failed it this last
+            semester. I ended up taking the one for non-majors, which still
+            counted, but I needed a professor that wasn't the one I had last
+            semester, & it was only him teaching the major specific class. In
+            retrospect it was only marginally different from the major one--you
+            just went a lot more into managerial accounting in the end since
+            people outside the major that take it will find it more useful in
+            their careers (I'd explain but it's not the most exciting LMAO).
+          </p>
+          <p>
+            Otherwise, everything else was new! I had Principles of Management,
+            Principles of Management Informational Systems, & another class I
+            won't give the name of (mostly because we're the only university
+            that does it & I'd rather not accidentally out where I go).
+            Thankfully I had very few supplies & books to buy this semester.
+            Only a manual I NEEDED to buy & I rented the book for the same class
+            (it was a novel, nothing crazy). Everything else, I believe, was
+            included in my tuition.
+          </p>
+          <p>
+            Now it doesn't look like a lot, but I was in lectures on Tuesday &
+            Thursday from 9:40 am till 4:00 pm. Say all you want about "that's
+            what grade school was like that's not bad" I haven't been in
+            highschool for 3 years now! I DRAAAGGED at different points in the
+            semester. I'm glad I'm not the world's worst morning person because
+            when I'm up I'm up, but UUUUUGHHH I'm surprised I was never late.
+          </p>
+          <p>
+            I scheduled it like this because Monday, Wednesday, & Friday I
+            worked in the office from 8:00am till 4:30pm. I needed that time
+            open to work & when I MIRACULOUSLY made it work & still had good
+            professors (thank you Rate My Professor) I would've been stupid to
+            give it up. So you can imagine why I felt like I was working like a
+            dog.
+            <img
+              src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
+              width="100%"
+            />
+          </p>
+          <h3>
+            <img
+              src="https://file.garden/anM3NRKssQGmKFsm/blog%20assets/tumblr_a3b8708b961bf928d58d0970d1037604_240a6825_75.webp"
+              width="30px"
+            />
+            <u>During the grind</u>
+            <img
+              src="https://file.garden/anM3NRKssQGmKFsm/blog%20assets/tumblr_a3b8708b961bf928d58d0970d1037604_240a6825_75.webp"
+              width="30px"
+            />
+          </h3>
+          <p>
+            I liked 3/4 of my classes, all things considered. I learnt a lot in
+            them & met some cool classmates! I've been really trying to be more
+            sociable & bond with my peers, & I think I excelled in that aspect!
+            It helped the class that shall not be named was kinda just self
+            improvement but loosely related to business, so I was incentivized
+            to work on myself socially.
+          </p>
+          <p>
+            Though...Principles of Management Information Systems? That
+            class...was sooooo fucking BOOOOORING!!
+          </p>
+          <p>
+            Now I did only have it on Tuesdays, but he required attendance & it
+            was such a SLOOOOOOG!!
+          </p>
+          <p>
+            This man would not SHUT UP about AI!! Even when the lesson didn't
+            remotely involve it, he would TRY to find a way to plug it! It was
+            like he was trying to manipulate us into not worrying about it or
+            giving some bullshit on how it'll help & "we won't have to work as
+            much but still make money". Bitch are are for real??? In a
+            capitalistic society??? you think these billionaires won't jump at
+            the opportunity to fire ALL of us if it meant they'd get more money
+            & AI could just do it??? PLEAAAASE
+          </p>
+          <p>
+            I was struggling to stay awake & occupied in that class. I played
+            Stardew, I've worked on the site, I've played fucking Earthbound on
+            my 3DS--ANYTHING to keep me from wanting to snooze away.
+          </p>
+          <p>
+            Didn't help the lectures only correlated with the exams--all the
+            homework was super similar to the informational systems class I took
+            last semester. They're basically Microsoft Excel tutorials? You go
+            through a guided one then you have an assignment where you do it all
+            yourself with all the techniques you've learned & it's automatically
+            grades. They're quick & painless--I've never had an issue with them.
+            But rather than the mix of Word & Excel tutorials in the class I had
+            last semester, it was JUST Excel this semester. Which wouldn't have
+            been terrible if the class wasn't, you know, so not worth my time.
+          </p>
+          <p>
+            As for my other classes, Principles of Management was pretty easy.
+            Just pay attention in lecture & a lot of that stuff was just common
+            sense to me. I don't know about classes like that, but they stick in
+            my memory to easy. I never studied for it & got through just fine.
+          </p>
+          <p>
+            The class I cannot name wasn't a typical class with lectures &
+            exams--it was a lot of participation, public speaking, & engaging
+            with your peers. I thought it was fun since I had it right in the
+            morning. Helped me get optimistic & energized for the rest of the
+            school day. I believe I only ever missed one session because I
+            forgot to get my Wellbutrin refilled & I was just NOT okay mentally.
+            So I took the day off--but that was pretty late in the semester. We
+            weren't doing anything crazy by that point.
+          </p>
+          <p>
+            For my redemption arc, however, in my accounting class--I fucking
+            hit the ground RUNNING on it. I knew a basic amount about all the
+            stuff before the content diverges to more managerial accounting (&
+            even then you still cover some in the main class). I spent a lot of
+            time outside of class working. I'd review the chapter we'd cover in
+            class before that session, write notes, then come in & the lecture
+            would fill in all the blanks. That helped me a lot because I wasn't
+            coming in clueless & since she was a new professor & we kinda had to
+            mold her into what we needed.
+          </p>
+          <p>
+            I tried not to get too big headed when it came to my performance in
+            that class because I didn't want it to nudge me into not trying as
+            hard. That class is NOT easy & there's just so much content you
+            review in such a short amount of time. Though I feel like I did a
+            great job holding myself accountable & being as prepared as I could
+            for the exams. Of which I did the optional, non-graded homework on
+            the portal we used to review all the chapters we'd cover on exams.
+            <img
+              src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
+              width="100%"
+            />
+          </p>
+          <h3>
+            <img
+              src="https://file.garden/anM3NRKssQGmKFsm/blog%20assets/tumblr_008ba4f79157f8bea12e782533058702_4f333ce3_75.webp"
+              width="30px"
+            />
+            <u>Personal Stuff</u>
+            <img
+              src="https://file.garden/anM3NRKssQGmKFsm/blog%20assets/tumblr_008ba4f79157f8bea12e782533058702_4f333ce3_75.webp"
+              width="30px"
+            />
+          </h3>
+          <p>
+            Outside of school, it's not outlandish for me to have little to no
+            social life outside of work & school. My schedule didn't allow for a
+            lot of sprees & I seldom went home to my parent's house (which was
+            pretty nice, in my opinion). You can say that's a little sad, but I
+            don't mind it a lot. I'm here to...learn at the end of the day. Plus
+            I've made so many good friends on here & it's not like I had NO ONE
+            to talk to or hung out with no one! It just wasn't in person, which
+            to be honest there aren't a lot of people around here I'm super
+            interested in knowing like that. I've been here too long & I've
+            meshed super well with very few people.
+          </p>
+          <p>
+            Living with my younger sister & her boyfriend, though? OOOOOH MY
+            GOOOD I HAAATE living with them!!!
+          </p>
+          <p>
+            It feels like I'm constantly the third wheel to a super drawn out
+            divorce. Everytime they squabble I'm like 'mom dad stop fightiiing'
+            in my bedroom because they always do it in the common space &
+            they're NEVER quiet about it. They even broke up for a little bit
+            around October. My mom & I were hoping it was for good & we tried
+            supporting her through it so she wouldn't just go back out of being
+            uncomfortable. Unfortunately that didn't last--which I can't say I'm
+            super bummed because that would've meant I would've been living with
+            her again this next school year, but I wouldn't have minded living
+            with JUST her. She's a lot more reasonable & his actions & lack of
+            initiative wouldn't have hindered her from, you know, doing basic
+            things around the apartment.
+          </p>
+          <p>These two are slobs in every sense of the word.</p>
+          <p>
+            Dishes upon dishes piled in the sink, I've seen a couple of
+            cockroaches by their trash--which is constantly full, the table is
+            covered with my sisters stuff because of her ADHD, floors are NEVER
+            vaccumed or mopped unless I do it, counters are covered with food
+            shit because they never wipe them down & they just leave stuff out
+            on the counter, the fridge is full & never cleaned---& SOOOOO on!!
+          </p>
+          <p>
+            It's BAD. Like BAD. I hated my dorm roommate last year--but she was
+            just a cunt who never communicated!! This! Sucks!
+          </p>
+          <p>
+            I'm stuck with them till July, but I'm planning on (with my folk's
+            blessing) moving to a place where I'm all on my own. I'm 99% most
+            likely staying at the same complex but in their one bedroom option.
+            I'm excited about it & I've been saving for a while for things like
+            furniture & other potential things. I actually asked for a lot of
+            apartment stuff for Christmas so the bigger stuff can get out of
+            the way.
+          </p>
+          <p>
+            Though till them I'm kinda just stuck with useless #1 & useless #2:
+            male edition. I'm grateful my mom has helped here & there with
+            getting my sister to do shit, but it's only been so much.
+          </p>
+          <p>
+            Besides all that I've been pretty alright. I've had very few
+            breakdown moments & I don't think I relapsed once this semester, so
+            I'd say that's a pretty big achievement!! Now I've cried & been on
+            edge & these midterms definitely threw me all sorts of different
+            directions, but I'd say I've had it pretty alright! maybe the world
+            wanted to give me a break after the rollercoaster I was on in early
+            2026. Who knows. Astrologists are saying Ascendent Taurus's are up
+            for a pretty good 2027, so I'm keeping my hopes up but realistic!!
+            <img
+              src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
+              width="100%"
+            />
+          </p>
+          <h3>
+            <img
+              src="https://file.garden/anM3NRKssQGmKFsm/blog%20assets/tumblr_b081eee542b79382fe710c1ab422e69a_b28fb9b0_75.webp"
+              width="30px"
+            />
+            <u>work work & more work</u>
+            <img
+              src="https://file.garden/anM3NRKssQGmKFsm/blog%20assets/tumblr_b081eee542b79382fe710c1ab422e69a_b28fb9b0_75.webp"
+              width="30px"
+            />
+          </h3>
+          <p>As I have mentioned, I am in fact employed.</p>
+          <p>
+            I work for the university I go to. Which is nice since I only live 5
+            minutes from campus & it's a relatively chill desk job. I usually
+            did my accounting studying during work.
+          </p>
+          <p>
+            I think the only thing I really hated was no one following their
+            office hours. Like students would come in looking for these people,
+            right? Then they'd ask where they are...I DON'T KNOW!! They could be
+            in Narnia for all I know!! & they'd had to change them MUUULTIPLE
+            times but STILL never followed them!! I get their busy people but
+            it's not super fun when I'm caught in the middle between pretty
+            disgruntled students or other staff members trying to get ahold of
+            these people & they're never here!!
+          </p>
+          <p>
+            They are doing restructuring since people are leaving & being
+            hired, so my boss is no longer my boss & she told me that I'd be
+            a-okay still working here, realistically, till the end of next
+            semester. Though I should start looking or asking around if they
+            need any positions filled. This is because we're moving systems that
+            do a lot of our financial & employee information, so stuff I do such
+            as student organization reimbursements will become obsolete since
+            organizations will be doing it through the system. Which is a bummer
+            since that was my favorite part of the job, but it was good
+            experience & those I worked with said they'd be more than happy to
+            put a letter of recommendation for me wherever I end up landing
+            after all this.
+          </p>
+          <p>
+            I've been passively looking since this has been hush hush for a
+            while, but now I'm glad people are actually able to TALK to me about
+            it & I'm no longer AS paranoid. If I have no reason to leave a job I
+            won't out of my need for routine & stability, so my loyalty is
+            pretty much guaranteed if you treat me right. So it's just been a
+            weird process but I'm glad my, now former, boss was advocating for
+            me. She's awesome & I hope the new position she has now is a lot
+            less demanding on her.
+          </p>
+          <p>
+            So for now I'm still here, but I'll probably let you guys know where
+            I end up landing! Though vaguely, as you can probably understand...
+            <img
+              src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
+              width="100%"
+            />
+          </p>
+          <h3>
+            <img
+              src="https://file.garden/anM3NRKssQGmKFsm/blog%20assets/tumblr_2e1c5885588b914e4e6300d1b79cee21_3ccab3fe_75.webp"
+              width="30px"
+            />
+            <u>torture & hell & all the most terrible things (finals)</u>
+            <img
+              src="https://file.garden/anM3NRKssQGmKFsm/blog%20assets/tumblr_2e1c5885588b914e4e6300d1b79cee21_3ccab3fe_75.webp"
+              width="30px"
+            />
+          </h3>
+          <p>
+            I jest but my finals weren't all that bad. My November was busy,
+            yes, but I've never had the most ball bustlingly excruciating finals
+            during my college career (knocking HEAVILY on wood).
+          </p>
+          <p>
+            I had only one official final, which was my accounting exam 4. It
+            wasn't cumulative, but rather covered the remaining three chapters
+            we had. We had a long while to study for it, & I struggled heavily
+            getting myself to do so. It's just that point in the semester where
+            you're finally able to relax a bit but even just a little bit causes
+            you to just feel unmotivated to do ANYTHING at ALL. I ended up
+            making an 84 on that exam, but with all my homework & all my other
+            exam grades, I turned things around this semester & made a 94 in
+            accounting!! I'm super proud of that & I hope I can keep up the
+            momentum moving forward now that I've found a way of studying that
+            works for me!
+          </p>
+          <p>
+            in my other classes, I had a final exam (that wasn't during finals)
+            in my Principles of Management Information Systems class & I believe
+            I finished with a 92-93? It was an A is all I can really remember
+            without looking.
+          </p>
+          <p>
+            In the class I cannot name I made a 90, so an A for us, & all we did
+            was a final reflective paper. It wasn't super formal, but I got a
+            good grade on it!
+          </p>
+          <p>
+            Then, SOMEHOW, in my principles of management class I got a 100.62%
+            I believe??? I...don't even know if that counts. All we had was a
+            Manager Interview (which I interviewed my mom) & aced, then a final
+            reflective paper that also wasn't super formal but was a SLOG
+            getting myself to do it. I would sit there staring at the screen
+            wishing I could just project the garbled mess in my mind on the
+            document. I also aced that, thankfully, but it was torture getting
+            myself through it.
+          </p>
+          <p>
+            I don't know how I managed a 4.0 this semester. I'm super proud of
+            myself & my folks told me I should be, especially after the hard
+            time I've had & the amount of work I've put into it. My college path
+            DEFINITELY hasn't been linear, but I'm hoping this is a great sign
+            moving forward. Even if I'm not always 4.0 semester material, I just
+            hope I can keep up the momentum & effort. Especially since I tend to
+            struggle during the spring.
+            <img
+              src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
+              width="100%"
+            />
+          </p>
+          <p>
+            This is the sparknotes, honestly, of my semester, but I can't really
+            think of anything else spectacular other than this! I just can't
+            believe it's over. The semesters are usually a blur, but it felt
+            like just yesterday I was suffering through tabling for my job
+            throughout the summer. Now next week's Christmas!
+          </p>
+          <p>
+            If...you can't tell...I love Christmas. My birthday is today, so
+            December means a lot to me, & subsequently Christmas! I dunno if
+            it's just the spirit, people finally fucking getting along for a
+            little while, the whimsy, or the lovely, chilly weather, but it just
+            makes me so happy & excited! No one loves Christmas more than an
+            agnostic witchy lesbian!!
+          </p>
+          <p>
+            We don't do anything particularly crazy, & with my mom's stepmom
+            having back surgery RIGHT AFTER Christmas, we're having a pretty
+            chill Christmas this year. They're coming over the 23rd to my folk's
+            place, we're eating pizza, & playing board games. I'm pretty jazzed
+            about that, honestly. I love the games we do but eating a shitton of
+            food then doing super active games makes me vomity, so I'm excited
+            for the lowkey Christmas. We're still doing stuff Eve & day of. I
+            make homemade cinnamon rolls for Christmas Eve breakfast & we wake
+            up bright & early on Christmas day for...Christmas! (my parents say
+            it has to be after 6 am for us to wake them up boooo) My mom usually
+            makes us breakfast, we have a midday crash nap, then we have dinner.
+            I'll probably be back on my apartment around the 26th-27th since I
+            wanna be back to work by the next week, but I'm still super jazzed
+            for all the festivities!!
+          </p>
+          <p>
+            Gonna be binging Christmas stuff--commercials, movies, specials--I
+            feel like I haven't done enough! I also have to finish a project you
+            guys may see, but you'll have to wait!!
+          </p>
+          <p>
+            Thank you guys for being awesome through this semester & I'm not
+            going anywhere anytime soon! I don't have any super concrete plans
+            but I've been tinkering & brainstorming different things! Plus
+            sometimes I just come up with the most random things on the spot, so
+            who knows what this next year will bring! I hope I get to meet more
+            awesome webmasters, do more things, & continue being the best me I
+            can be.
+          </p>
+          <p>
+            I hope you guys also have a lovely holiday, enjoyed me chronicling
+            my Fall 2026 semester adventures, & here's to an awesome 2027!!
+            <img
+              src="https://file.garden/anM3NRKssQGmKFsm/blog%20assets/tumblr_1595a8cff901f9b11d7a13e4c14d6d02_baa3900b_75.webp"
+              width="30px"
+            />
+          </p>
+          <section class="tags">
+            <a href="personal">#personal</a>
+            <a href="work">#work</a>
+            <a href="school">#school</a>
+            <a href="latest-post">#latest-post</a>
+          </section>
+        </article>
 
-        <article class="post video-games fandom latest-post">
+        <article class="post video-games fandom">
           <div class="post-header">
             @lee-nogginzmart <time>06/28/2026, 5:12 pm</time>
           </div>
@@ -311,237 +842,585 @@
             />
           </h2>
           <p>
-            I hope everyone's been well & having a good Pride month!! I haven't really done much other than work & prepare for Artfight, to be honest. Summer depression is REAL & is my seasonal depression (fucking hate the heat). 
+            I hope everyone's been well & having a good Pride month!! I haven't
+            really done much other than work & prepare for Artfight, to be
+            honest. Summer depression is REAL & is my seasonal depression
+            (fucking hate the heat).
           </p>
           <p>
-            Some of you know, but...I dunno why you're here if you don't know, but DELTARUNE CHAPTER 5 CAME OUT!! It's CRAZY ALONE that we got another chapter so soon, but it's hard to follow up how incredible chapters 3 & 4 were. So going in I tried to have as little expectations as possible as to not get disappointed or judge the chapter unfairly. I wanted to talk about how I felt about it! & as of writing this (drafting June 25th, 2026) I have finished the chapter!
+            Some of you know, but...I dunno why you're here if you don't know,
+            but DELTARUNE CHAPTER 5 CAME OUT!! It's CRAZY ALONE that we got
+            another chapter so soon, but it's hard to follow up how incredible
+            chapters 3 & 4 were. So going in I tried to have as little
+            expectations as possible as to not get disappointed or judge the
+            chapter unfairly. I wanted to talk about how I felt about it! & as
+            of writing this (drafting June 25th, 2026) I have finished the
+            chapter!
           </p>
           <p>
-            I do want to preface what I did prior to chapter 5 coming out. So, when chapters 3 & 4 came out, it had been so long since I played chapter 1 & 2 that I did those playthroughs on a different Steam account (I didn't have my own yet). So, as a result, after I did an initial playthrough of 3 & 4 I went through & played the entire game thus far (secrets & all) so I would have a 100% MAIN ROUTE playthrough.
+            I do want to preface what I did prior to chapter 5 coming out. So,
+            when chapters 3 & 4 came out, it had been so long since I played
+            chapter 1 & 2 that I did those playthroughs on a different Steam
+            account (I didn't have my own yet). So, as a result, after I did an
+            initial playthrough of 3 & 4 I went through & played the entire game
+            thus far (secrets & all) so I would have a 100% MAIN ROUTE
+            playthrough.
           </p>
           <p>
-            That was...NOT easy. I would NEVER say I am a pro gamer--I am actually quite terrible at video games. I guess that's why I gravitate TOWARD RPG's because they're more story based & more strategic rather than...dealing with my subpar motor capabilities, reaction time, & most importantly...patience.
+            That was...NOT easy. I would NEVER say I am a pro gamer--I am
+            actually quite terrible at video games. I guess that's why I
+            gravitate TOWARD RPG's because they're more story based & more
+            strategic rather than...dealing with my subpar motor capabilities,
+            reaction time, & most importantly...patience.
           </p>
           <p>
-            Because I am aware some people are waiting till the entire game comes out. Which...dude, you're never going to get to play it; you're going to be in the grave before then /j, people who can't afford to buy the Steam release & haven't played the most latest chapters, & those who are just behind the ball & haven't gotten around to playing yet. Which is totally cool! Don't let people make you feel bad for that! I wish everyone that wanted to could play this game in its entirety!
+            Because I am aware some people are waiting till the entire game
+            comes out. Which...dude, you're never going to get to play it;
+            you're going to be in the grave before then /j, people who can't
+            afford to buy the Steam release & haven't played the most latest
+            chapters, & those who are just behind the ball & haven't gotten
+            around to playing yet. Which is totally cool! Don't let people make
+            you feel bad for that! I wish everyone that wanted to could play
+            this game in its entirety!
           </p>
           <p>
-            SO I will be spoilering off my review, thoughts, & theory sections of this post. Those who don't give a fuck about Deltarune...read anyway or just scroll past, it's all good. Otherwise, I hope you guys catching up will eventually feel ready to read this & enjoy what I got to say! I've been playing & waiting since day 1 with Deltarune, so I definitely feel a lot towards this game & especially this chapter!
+            SO I will be spoilering off my review, thoughts, & theory sections
+            of this post. Those who don't give a fuck about Deltarune...read
+            anyway or just scroll past, it's all good. Otherwise, I hope you
+            guys catching up will eventually feel ready to read this & enjoy
+            what I got to say! I've been playing & waiting since day 1 with
+            Deltarune, so I definitely feel a lot towards this game & especially
+            this chapter!
           </p>
           <p>
-            So, 
-              <b>
-                <u>
-                  <i>
-                    SPOILERS for Deltarune THUS FAR!!! Proceed with caution!!
-                  </i>
-                </u>
-              </b>
+            So,
+            <b>
+              <u>
+                <i>
+                  SPOILERS for Deltarune THUS FAR!!! Proceed with caution!!
+                </i>
+              </u>
+            </b>
           </p>
           <p>
             Anyway, lets get started!!
-            <img 
-            src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
-            width="100%"
+            <img
+              src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
+              width="100%"
             />
           </p>
           <h3>
-            <u>
-              GOING IN : INITIAL THOUGHTS
-            </u>
+            <u> GOING IN : INITIAL THOUGHTS </u>
           </h3>
           <details closed="readmore">
             <summary>read more</summary>
             <p>
-              I was grateful I caught up with my 100% playthrough so I didn't have to do any homework before going in. I didn't mind doing the twice over last year, & when 2 came out I replayed 1, but since I'm...stupid & not good a vidya gems I'm SUPER happy I don't have to do the fucking chapter 3 secret boss again. That took me WEEKS. 
+              I was grateful I caught up with my 100% playthrough so I didn't
+              have to do any homework before going in. I didn't mind doing the
+              twice over last year, & when 2 came out I replayed 1, but since
+              I'm...stupid & not good a vidya gems I'm SUPER happy I don't have
+              to do the fucking chapter 3 secret boss again. That took me WEEKS.
             </p>
             <p>
-              I honestly didn't think I was going to be able to do just one playthrough perfectly. I had save slot 1 saved permanently reaaally early in the chapter in case I needed to go again to 100% everything. As far as I am aware NOW, I don't think I'll need to do that. Which is awesome!
+              I honestly didn't think I was going to be able to do just one
+              playthrough perfectly. I had save slot 1 saved permanently
+              reaaally early in the chapter in case I needed to go again to 100%
+              everything. As far as I am aware NOW, I don't think I'll need to
+              do that. Which is awesome!
             </p>
             <p>
-              I also played it with my little brother on call. Last year he watched me play chapters 3 & 4 in my room, but since I live on my own & have work we just ended up doing that! We also like to voice act the entire thing to make it more engaging, so that was fun!! Thankfully my job is dead enough I bulldozed through chapter 5 with him pretty easily.
+              I also played it with my little brother on call. Last year he
+              watched me play chapters 3 & 4 in my room, but since I live on my
+              own & have work we just ended up doing that! We also like to voice
+              act the entire thing to make it more engaging, so that was fun!!
+              Thankfully my job is dead enough I bulldozed through chapter 5
+              with him pretty easily.
             </p>
             <p>
-              Now, chapter 5 had really big boots to fill. 3 & 4 were an incredible package to get together & they were both so strong in their character dynamics, lore drops, & not to mention general game mechanics & environments. 3 was super cool in the rating system from Tenna's games & the alone gaming sessions between those games to get the shadow mantle for the secret boss. It was a perfect dissonance of jovial fun which is typical of Toby but also the unnerving underbelly of what might be going down that we still aren't aware of. 
+              Now, chapter 5 had really big boots to fill. 3 & 4 were an
+              incredible package to get together & they were both so strong in
+              their character dynamics, lore drops, & not to mention general
+              game mechanics & environments. 3 was super cool in the rating
+              system from Tenna's games & the alone gaming sessions between
+              those games to get the shadow mantle for the secret boss. It was a
+              perfect dissonance of jovial fun which is typical of Toby but also
+              the unnerving underbelly of what might be going down that we still
+              aren't aware of.
             </p>
             <p>
-              4 especially followed up with more of that moody atmosphere & was more beautiful than silly--the music was breathtaking & the angst with the roaring knight was incredibly gripping. Not to mention that final boss fight!! DUDE?? & THE SHIT AT NOELLE'S HOUSE??? YURI & FUCKING DESS STUFF??? It just felt perfect--& I think I knew then it was going to be hard to follow up such a great middle.
+              4 especially followed up with more of that moody atmosphere & was
+              more beautiful than silly--the music was breathtaking & the angst
+              with the roaring knight was incredibly gripping. Not to mention
+              that final boss fight!! DUDE?? & THE SHIT AT NOELLE'S HOUSE???
+              YURI & FUCKING DESS STUFF??? It just felt perfect--& I think I
+              knew then it was going to be hard to follow up such a great
+              middle.
             </p>
             <p>
-              & with the ending of chapter 4 really making me anxious of what was going to happen next, I think everyone was rattling around with what was going to happen at the festival. Was Asriel going to show up? Is this when shit hits the fan & the whole town just explodes? Will Friend inside me REALLY happen?!??!!? All we could do is think & wait!!
+              & with the ending of chapter 4 really making me anxious of what
+              was going to happen next, I think everyone was rattling around
+              with what was going to happen at the festival. Was Asriel going to
+              show up? Is this when shit hits the fan & the whole town just
+              explodes? Will Friend inside me REALLY happen?!??!!? All we could
+              do is think & wait!!
             </p>
             <p>
-              So, it's finally here, & I played it! I'm surprised I did it in 2 days, especially since now I'm employed & last summer it took me weeks to do it all & I was...very much not employed. I guess I was just that excited to see what all was going to go down! I can't say I'm disappointed, but I definitely have thoughts! 
+              So, it's finally here, & I played it! I'm surprised I did it in 2
+              days, especially since now I'm employed & last summer it took me
+              weeks to do it all & I was...very much not employed. I guess I was
+              just that excited to see what all was going to go down! I can't
+              say I'm disappointed, but I definitely have thoughts!
             </p>
           </details>
-          <img 
+          <img
             src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
             width="100%"
-            />
+          />
           <h3>
-            <u>
-              CHAPTER 5 REVIEW
-            </u>
+            <u> CHAPTER 5 REVIEW </u>
           </h3>
           <details closed="readmore">
             <summary>read more</summary>
             <p>
-              I just want to preface, I LOVED this chapter. I don't hate or dislike any of the chapters. All of them are fun & gripping in their own way, including this one! So don't misconstrue what I have to say thinking I was dissatisfied or didn't think Toby & his team did an amazing job. 
+              I just want to preface, I LOVED this chapter. I don't hate or
+              dislike any of the chapters. All of them are fun & gripping in
+              their own way, including this one! So don't misconstrue what I
+              have to say thinking I was dissatisfied or didn't think Toby & his
+              team did an amazing job.
             </p>
             <p>
-              Though I feel like I would've been more happy with 5 if it was a package deal like 3 & 4. Obviously the chapters aren't meant to be something to experience independent from everything else, hence them being chapters of a whole, but this chapter especially, I felt, needed something with it to feel more satisfying.
+              Though I feel like I would've been more happy with 5 if it was a
+              package deal like 3 & 4. Obviously the chapters aren't meant to be
+              something to experience independent from everything else, hence
+              them being chapters of a whole, but this chapter especially, I
+              felt, needed something with it to feel more satisfying.
             </p>
             <p>
-              I do believe MOST of the chapter felt like the experience I wanted. The beginning was strong, the festival was ADORABLE (YURI YURI YURI) & all the character interactions were lovely! I don't even think the flowers were underbaked. Yeah, there are a lot of them & a lot of characters to characterize, but I feel like the mechanic where you can hang out with them in the cafe is a great way to supplement what they can't get to during the main game without compromising the flow of the story. Though I personally wouldn't have minded waiting a little while longer to get 5 & 6 as a package deal. Since, on the main route, 5 ends so abruptly & at such a tense moment that when it was over I was like..."shit, that's it?"
+              I do believe MOST of the chapter felt like the experience I
+              wanted. The beginning was strong, the festival was ADORABLE (YURI
+              YURI YURI) & all the character interactions were lovely! I don't
+              even think the flowers were underbaked. Yeah, there are a lot of
+              them & a lot of characters to characterize, but I feel like the
+              mechanic where you can hang out with them in the cafe is a great
+              way to supplement what they can't get to during the main game
+              without compromising the flow of the story. Though I personally
+              wouldn't have minded waiting a little while longer to get 5 & 6 as
+              a package deal. Since, on the main route, 5 ends so abruptly & at
+              such a tense moment that when it was over I was like..."shit,
+              that's it?"
             </p>
             <p>
-              Which I mean...if that was the point, then they did a good job! I just...I dunno, I think I'm just spoiled but I've waited longer for chapters, I wouldn't have minded! 
+              Which I mean...if that was the point, then they did a good job! I
+              just...I dunno, I think I'm just spoiled but I've waited longer
+              for chapters, I wouldn't have minded!
             </p>
             <p>
-              But about the chapter itself, KRIS WHY ARE YOU G R E E N?? /j but in all seriousness though...it's pretty evident that Kris can't LIVE without the soul but to see them be out long enough to start going pale? rotting? I dunno but I was like oooh shit.
+              But about the chapter itself, KRIS WHY ARE YOU G R E E N?? /j but
+              in all seriousness though...it's pretty evident that Kris can't
+              LIVE without the soul but to see them be out long enough to start
+              going pale? rotting? I dunno but I was like oooh shit.
             </p>
             <p>
-              Plus when you interact with the blood stain it's like 'I should probably clean this up at some point' or something along those lines & I'm like YEAH DUDE. But it really shows how kinda...absent Toriel can be? I know she's probably going through a lot right now as well, but how do you just miss a pretty...obvious splat of red on the carpet? That or the bed & cart cover it up that well.
+              Plus when you interact with the blood stain it's like 'I should
+              probably clean this up at some point' or something along those
+              lines & I'm like YEAH DUDE. But it really shows how kinda...absent
+              Toriel can be? I know she's probably going through a lot right now
+              as well, but how do you just miss a pretty...obvious splat of red
+              on the carpet? That or the bed & cart cover it up that well.
             </p>
             <p>
-              Bro...but the festival was so cute. Plus I loved how we visited castle town at the beginning of the chapter. I loved the trash gang fight (although it took me a couple times, I was super rusty since it was my first fight) & WHY THE FUCK IS THE FREEDOM MOTIF IN THE THEME HELLO???
+              Bro...but the festival was so cute. Plus I loved how we visited
+              castle town at the beginning of the chapter. I loved the trash
+              gang fight (although it took me a couple times, I was super rusty
+              since it was my first fight) & WHY THE FUCK IS THE FREEDOM MOTIF
+              IN THE THEME HELLO???
             </p>
             <p>
-              I also loved how everyone was excited for Susie & wanted to help her feel ready for her date with Noelle. Like GIRL YES YOU DESERVE LOVE!!
+              I also loved how everyone was excited for Susie & wanted to help
+              her feel ready for her date with Noelle. Like GIRL YES YOU DESERVE
+              LOVE!!
             </p>
             <p>
-              UGH! SUSELLE MY BELOVED!! No shade to people that ship anything else (highkey would be down for Susie x Kris x Noelle) but YES YES YES YES I was trying so hard not to squeal at work I was just so happy. EVERYTHING WAS SO CUUUUUTE!! THEY'RE SO HOPELESS!! I've seen people say Toby is just three lesbians in a trenchcoat because...why is this so perfect?
+              UGH! SUSELLE MY BELOVED!! No shade to people that ship anything
+              else (highkey would be down for Susie x Kris x Noelle) but YES YES
+              YES YES I was trying so hard not to squeal at work I was just so
+              happy. EVERYTHING WAS SO CUUUUUTE!! THEY'RE SO HOPELESS!! I've
+              seen people say Toby is just three lesbians in a trenchcoat
+              because...why is this so perfect?
             </p>
             <p>
-              I was so sad when it had to end. Also Toby if Rudy is dead I will be at your house easy to kick you in the nards because NO THIS GAME IS LITERALLY A HORROR MOVIE FOR NOELLE QUIT MAKING HER SUFFERRRR
+              I was so sad when it had to end. Also Toby if Rudy is dead I will
+              be at your house easy to kick you in the nards because NO THIS
+              GAME IS LITERALLY A HORROR MOVIE FOR NOELLE QUIT MAKING HER
+              SUFFERRRR
             </p>
             <p>
-              Also not Susie making me think for a second she was catching onto Kris being a little shit & actually being the reason these fountains are getting created. Toby messing with me all the damn time.
+              Also not Susie making me think for a second she was catching onto
+              Kris being a little shit & actually being the reason these
+              fountains are getting created. Toby messing with me all the damn
+              time.
             </p>
             <p>
-              To talk about the dark world, I really liked it!! I enjoyed how it played on chapter one's aesthetic but later on it became more unique with its own vibe & aesthetic! Definitely played on nostalgia being a big factor in a world surrounding Asgore. I really liked the 2D sidescroller game mechanic! Now...was some of the platforming for the pink coins ABSOLUTELY INSANITY INDUCING??? ...yes, but I eventually did it but fuck...I wanted to snap my computer so many times.
+              To talk about the dark world, I really liked it!! I enjoyed how it
+              played on chapter one's aesthetic but later on it became more
+              unique with its own vibe & aesthetic! Definitely played on
+              nostalgia being a big factor in a world surrounding Asgore. I
+              really liked the 2D sidescroller game mechanic! Now...was some of
+              the platforming for the pink coins ABSOLUTELY INSANITY INDUCING???
+              ...yes, but I eventually did it but fuck...I wanted to snap my
+              computer so many times.
             </p>
             <p>
-              I really hope Hopschef is in my castle town next chapter because I loved him so much you have no idea. Also I did the fucking time trial for his sourdough thinking I was going to get a pink coin from it? How TF am I supposed to complete it in 8 seconds? Hello??? Anyway my brother & I were like wtf man & just ditched it to find the rest of the coins.
+              I really hope Hopschef is in my castle town next chapter because I
+              loved him so much you have no idea. Also I did the fucking time
+              trial for his sourdough thinking I was going to get a pink coin
+              from it? How TF am I supposed to complete it in 8 seconds?
+              Hello??? Anyway my brother & I were like wtf man & just ditched it
+              to find the rest of the coins.
             </p>
             <p>
-              Also kudos to all the people being on their game with walkthroughs & directions for everything. I don't think I would've found all the pink coins without help. Some of them were in the most asinine places & routes. Some I guessed were probably to get more pink coins but eh. I found the 10 for the secret boss key pretty easily, but for the rest to get the gear? UUUUGGGGHHHHH (fuck you flower puzzle in the top of the castle I hope you fall into a ditch)
+              Also kudos to all the people being on their game with walkthroughs
+              & directions for everything. I don't think I would've found all
+              the pink coins without help. Some of them were in the most asinine
+              places & routes. Some I guessed were probably to get more pink
+              coins but eh. I found the 10 for the secret boss key pretty
+              easily, but for the rest to get the gear? UUUUGGGGHHHHH (fuck you
+              flower puzzle in the top of the castle I hope you fall into a
+              ditch)
             </p>
             <p>
-              Post mortem, I think seeing some of Toby's commentary about the chapter & what it was going to mean helped me appreciate & understand it better. This chapter really is the last fun adventure before shit gets real, & I think after 4 I get why he did that. Three was super fun, yes, but 4 really was a change in tone & to just keep getting darker I think wouldn't be entirely Toby. Doesn't change how I feel about the timing of chapters & 5 on itself but I can see his intentions behind it.
+              Post mortem, I think seeing some of Toby's commentary about the
+              chapter & what it was going to mean helped me appreciate &
+              understand it better. This chapter really is the last fun
+              adventure before shit gets real, & I think after 4 I get why he
+              did that. Three was super fun, yes, but 4 really was a change in
+              tone & to just keep getting darker I think wouldn't be entirely
+              Toby. Doesn't change how I feel about the timing of chapters & 5
+              on itself but I can see his intentions behind it.
             </p>
             <p>
-              Also with all the fan interpretations of what they thought 5 was going to be like, I kinda wonder if Toby & his team went out of their way to subvert expectations. I can't be too certain of that because I'm sure they do a lot of preplanning & premeditation which could predate a whole lot of speculation, but I definitely didn't expect the more East Asian influence & aesthetic. Not to mention FLOWERY & that fucking piece of shit (#hatingflowerybecauseralseidoes) but I wouldn't be lying if I said I would've preferred a lot of these fan interpretations over the one we got. I think that's just me & what I like aesthetically & what would've fit for the narrative & characters. THERE IS NOTHING WRONG WITH EAST ASIAN INFLUENCE & AESTHETICS, DON'T GET ME WRONG! I just...I dunno, it feels odd for a chapter surrounding Asgore & his shop. That's just me, though.
+              Also with all the fan interpretations of what they thought 5 was
+              going to be like, I kinda wonder if Toby & his team went out of
+              their way to subvert expectations. I can't be too certain of that
+              because I'm sure they do a lot of preplanning & premeditation
+              which could predate a whole lot of speculation, but I definitely
+              didn't expect the more East Asian influence & aesthetic. Not to
+              mention FLOWERY & that fucking piece of shit
+              (#hatingflowerybecauseralseidoes) but I wouldn't be lying if I
+              said I would've preferred a lot of these fan interpretations over
+              the one we got. I think that's just me & what I like aesthetically
+              & what would've fit for the narrative & characters. THERE IS
+              NOTHING WRONG WITH EAST ASIAN INFLUENCE & AESTHETICS, DON'T GET ME
+              WRONG! I just...I dunno, it feels odd for a chapter surrounding
+              Asgore & his shop. That's just me, though.
             </p>
             <p>
-              Bro...but some of these portraits & gags in this chapter are PRICELESS. Like Ralsei is FUCKING PISSED in this chapter! What piss in their Cheerios??? I loved it personally, & I can kinda see why Ralsei was so standoffish. Flowery is quite literally all Ralsei can't really be or feels like they can't be (or least that's the interpretation I got). & how Flowery's flagrant disregard for the rules of the world peev Ralsei off to no end. I thought that was really cool, especially following 4 when we also got some pretty good Ralsei growth & characterization. I think this is a natural stream of events when it comes to them & their exploration of self & their feelings independent of Susie, Kris, & their job.
+              Bro...but some of these portraits & gags in this chapter are
+              PRICELESS. Like Ralsei is FUCKING PISSED in this chapter! What
+              piss in their Cheerios??? I loved it personally, & I can kinda see
+              why Ralsei was so standoffish. Flowery is quite literally all
+              Ralsei can't really be or feels like they can't be (or least
+              that's the interpretation I got). & how Flowery's flagrant
+              disregard for the rules of the world peev Ralsei off to no end. I
+              thought that was really cool, especially following 4 when we also
+              got some pretty good Ralsei growth & characterization. I think
+              this is a natural stream of events when it comes to them & their
+              exploration of self & their feelings independent of Susie, Kris, &
+              their job.
             </p>
             <p>
-              Dude, the other flowers too were really fun! I believe my favorites would have to be Yellow, Blue, & Green. Green is just so...mood. Just happy to be there & came in clutch so many times oml thank you. Yellow & Blue are also just PRECIOUS!! THIS CHAPTER IS SO FUCKING GAY, GUYS!! DURING PRIDE MONTH, TOO??? UGH! I loved Blue's dialogue & personality so much, his "flowery" (heh) dialogue was so appropriate & I had lots of fun voice acting for them. Yellow also...bless their heart, scared the fucking shit out of Susie & Ralsei LMAO! They're just sweethearts, & I loved every second we got with them. Plus the more "oh shit" you feel as Blue investigates what happened to Yellow & how easily misconstrued it can all be. I thought that was HILARIOUS.
+              Dude, the other flowers too were really fun! I believe my
+              favorites would have to be Yellow, Blue, & Green. Green is just
+              so...mood. Just happy to be there & came in clutch so many times
+              oml thank you. Yellow & Blue are also just PRECIOUS!! THIS CHAPTER
+              IS SO FUCKING GAY, GUYS!! DURING PRIDE MONTH, TOO??? UGH! I loved
+              Blue's dialogue & personality so much, his "flowery" (heh)
+              dialogue was so appropriate & I had lots of fun voice acting for
+              them. Yellow also...bless their heart, scared the fucking shit out
+              of Susie & Ralsei LMAO! They're just sweethearts, & I loved every
+              second we got with them. Plus the more "oh shit" you feel as Blue
+              investigates what happened to Yellow & how easily misconstrued it
+              can all be. I thought that was HILARIOUS.
             </p>
             <p>
-              Not to say I didn't like the other Flowers! I do think Orange was very one note, I don't think they really knew what to do with them. I also loved Seth but I feel like they needed a little more to stand out. I struggled to come up with a voice for them & kept changing it throughout the playthrough. I kept trying to do an Alphys thing but I just wasn't vibing with it. Their plights are very interesting, though, & I enjoyed all of their motivations on why they're doing what they're doing. Aqua is just so much fun, is a silly goose--no notes. & Flowery himself is the scum of the Earth. I'm joshing but I feel like with SO many characters trying to share screentime, we didn't get a lot of chances to really bond with Flowery like other chapters main antagonists.
+              Not to say I didn't like the other Flowers! I do think Orange was
+              very one note, I don't think they really knew what to do with
+              them. I also loved Seth but I feel like they needed a little more
+              to stand out. I struggled to come up with a voice for them & kept
+              changing it throughout the playthrough. I kept trying to do an
+              Alphys thing but I just wasn't vibing with it. Their plights are
+              very interesting, though, & I enjoyed all of their motivations on
+              why they're doing what they're doing. Aqua is just so much fun, is
+              a silly goose--no notes. & Flowery himself is the scum of the
+              Earth. I'm joshing but I feel like with SO many characters trying
+              to share screentime, we didn't get a lot of chances to really bond
+              with Flowery like other chapters main antagonists.
             </p>
             <p>
-              I really do get why they were fighting so hard & why they cared for Asgore so deeply. All of them. It also really hurt me how Asgore really was just using them to get to his initial goal when all they wanted to do was repay him the love he had given them all these years with prolonging their lives. Not to mention their plights to LIVE LIVES & fulfill dreams they've had. Though if only they had to bodies to do & engage in such things, which they try to do in the dark world.
+              I really do get why they were fighting so hard & why they cared
+              for Asgore so deeply. All of them. It also really hurt me how
+              Asgore really was just using them to get to his initial goal when
+              all they wanted to do was repay him the love he had given them all
+              these years with prolonging their lives. Not to mention their
+              plights to LIVE LIVES & fulfill dreams they've had. Though if only
+              they had to bodies to do & engage in such things, which they try
+              to do in the dark world.
             </p>
             <p>
-              I thought that was really interesting, & it really hurt we had to say goodbye to them. I would've loved to see them interacting in Castle Town with the other residents. Not to mention Flowery continuing to ragebait the fuck out of Ralsei. Like...the others it could possibly happen, but now...I think Flowey doesn't really have a chance of doing that (even with Susie's effort at the end of the chapter).
+              I thought that was really interesting, & it really hurt we had to
+              say goodbye to them. I would've loved to see them interacting in
+              Castle Town with the other residents. Not to mention Flowery
+              continuing to ragebait the fuck out of Ralsei. Like...the others
+              it could possibly happen, but now...I think Flowey doesn't really
+              have a chance of doing that (even with Susie's effort at the end
+              of the chapter).
             </p>
             <p>
-              I also raised an eyebrow when Flowery was explaining his plight & how...literally we're doing the same thing but for Castle Town. Why do we get to exist & have a community while they can't? They're bad because we're not involved in doing it? I don't know why I hadn't thought about it before hand, but yeah. I get there shouldn't be a LOT of dark worlds BECAUSE of the prophecy, but at the end of the day Castle Town probably won't be allowed to exist forever. Which I think will be something we might have to grapple with at the end of the game. Or not. Toby & his team are always full of surprises.
+              I also raised an eyebrow when Flowery was explaining his plight &
+              how...literally we're doing the same thing but for Castle Town.
+              Why do we get to exist & have a community while they can't?
+              They're bad because we're not involved in doing it? I don't know
+              why I hadn't thought about it before hand, but yeah. I get there
+              shouldn't be a LOT of dark worlds BECAUSE of the prophecy, but at
+              the end of the day Castle Town probably won't be allowed to exist
+              forever. Which I think will be something we might have to grapple
+              with at the end of the game. Or not. Toby & his team are always
+              full of surprises.
             </p>
             <p>
-              Now I wanna talk about the secret boss. Initially I was like OH...OKAY?? but after reading stuff on Toby's intentions with the chapter, as I mentioned before, ....yeah I get it. That battle was fun! It wasn't AGGRESSIVELY hard & honestly I wouldn't be against doing it again if I ever wanted to play the game all over again. Mechanically it was super interesting with the purple soul & the dating sim homages. I fucking HATED THE BOMBS!! I KEPT DYING TO THAT!! IT PISSED ME OFFFFF but otherwise the battle was pretty easy to memorize the patterns of & master!
+              Now I wanna talk about the secret boss. Initially I was like
+              OH...OKAY?? but after reading stuff on Toby's intentions with the
+              chapter, as I mentioned before, ....yeah I get it. That battle was
+              fun! It wasn't AGGRESSIVELY hard & honestly I wouldn't be against
+              doing it again if I ever wanted to play the game all over again.
+              Mechanically it was super interesting with the purple soul & the
+              dating sim homages. I fucking HATED THE BOMBS!! I KEPT DYING TO
+              THAT!! IT PISSED ME OFFFFF but otherwise the battle was pretty
+              easy to memorize the patterns of & master!
             </p>
             <p>
-              Mew Mew was adorable & a pleasant surprise to see her come back. BRO & the music was so silly & fun, too. My brother & I were like "HATSUNE MIKU!?!", it was glorious.
+              Mew Mew was adorable & a pleasant surprise to see her come back.
+              BRO & the music was so silly & fun, too. My brother & I were like
+              "HATSUNE MIKU!?!", it was glorious.
             </p>
             <p>
-              Also, if you were curious about my secret boss ratings based on difficulty, from easiest to hardest, I'd say Spamton Neo, Mew Mew, Gerson, Jevil, Then the Roaring Knight.
+              Also, if you were curious about my secret boss ratings based on
+              difficulty, from easiest to hardest, I'd say Spamton Neo, Mew Mew,
+              Gerson, Jevil, Then the Roaring Knight.
             </p>
             <p>
-              To give some context...I wouldn't mind fighting Jevil again because I love him & his theme. but the ROARING KNIGHT??? I DREAD the thought of replaying this game & having to redo that fight. It's so FUCKING HARD. I HATED IT. It was cool but I HATED ITTTTTT!! If I wasn't such a stubborn bastard I probably would've given up at some point. I had to take so many breaks because it was pissing me off so royally.
+              To give some context...I wouldn't mind fighting Jevil again
+              because I love him & his theme. but the ROARING KNIGHT??? I DREAD
+              the thought of replaying this game & having to redo that fight.
+              It's so FUCKING HARD. I HATED IT. It was cool but I HATED
+              ITTTTTT!! If I wasn't such a stubborn bastard I probably would've
+              given up at some point. I had to take so many breaks because it
+              was pissing me off so royally.
             </p>
             <p>
-              Back to the topic at hand, though, I did have to go back & get the egg after seeing if there was one in this chapter (again, thank you guidemakers). I feel like it was appropriate to have it like that, especially as the last one. With a chapter that has nostalgia so integral, having it pretty similar to chapter one's felt apt. I also liked how haunting it was to receive the egg. I really do wonder what the eggs will do. I don't remember any theories on the top of my head so I guess that'll be homework for me.
+              Back to the topic at hand, though, I did have to go back & get the
+              egg after seeing if there was one in this chapter (again, thank
+              you guidemakers). I feel like it was appropriate to have it like
+              that, especially as the last one. With a chapter that has
+              nostalgia so integral, having it pretty similar to chapter one's
+              felt apt. I also liked how haunting it was to receive the egg. I
+              really do wonder what the eggs will do. I don't remember any
+              theories on the top of my head so I guess that'll be homework for
+              me.
             </p>
             <p>
-              Finally, the final boss wasn't too bad. I especially sucked at it because I am not good at the bullet Hell & I am quite the worst at dodging shit, so it took me a couple of times. I don't...know...if I got to it before the patch to make it easier? I believe I did after the patch? Either way, I think it's funny how people are like 'hehe finished it before the patch dweebs'. Don't have to tell me twice that I'm bad at the game.
+              Finally, the final boss wasn't too bad. I especially sucked at it
+              because I am not good at the bullet Hell & I am quite the worst at
+              dodging shit, so it took me a couple of times. I don't...know...if
+              I got to it before the patch to make it easier? I believe I did
+              after the patch? Either way, I think it's funny how people are
+              like 'hehe finished it before the patch dweebs'. Don't have to
+              tell me twice that I'm bad at the game.
             </p>
             <p>
-              Also...fuck, now Asgore's been taken too by the Roaring Knight. I know people are pretty removed from Undyne. Like yeah she had a pretty prominent role in the town but Asgore's absence directly effects us & our family. I'm curious how that coupled with Rudy...dying? getting sicker? ??? will effect the upcoming chapters.
+              Also...fuck, now Asgore's been taken too by the Roaring Knight. I
+              know people are pretty removed from Undyne. Like yeah she had a
+              pretty prominent role in the town but Asgore's absence directly
+              effects us & our family. I'm curious how that coupled with
+              Rudy...dying? getting sicker? ??? will effect the upcoming
+              chapters.
             </p>
             <p>
-              I was also pretty bummed that we didn't get to see Noelle again after the dark world. I get it was night time & tensions were high, especially on Susie's part but...I dunno. I really wanted to see more of her. Now, is that probably because Kris just said Noelle had to leave rather than, you know, her DAD FUCKING PASSING THE FUCK OUT....YES...BUT Kris pisses me off (as much as I love them) & I can't be too surprised.
+              I was also pretty bummed that we didn't get to see Noelle again
+              after the dark world. I get it was night time & tensions were
+              high, especially on Susie's part but...I dunno. I really wanted to
+              see more of her. Now, is that probably because Kris just said
+              Noelle had to leave rather than, you know, her DAD FUCKING PASSING
+              THE FUCK OUT....YES...BUT Kris pisses me off (as much as I love
+              them) & I can't be too surprised.
             </p>
             <p>
-              So we walk Susie home & it's no surprise that Susie lives full time in the Dark World. From what's implied, if I could go to a place where people genuinely loved me & my parents wouldn't come searching...I would. I really empathize with that. Plus seeing the montage of her getting things ready for Noelle because she believe including her could help them fix this situation I thought was precious. Though I'm scared after Rudy's accident how Noelle will be. Whether doing something like that would do more harm than good. Who knows, especially since after all that happened in 5 I think Noelle is inclined to trust Susie & confide in her. But I guess we'll have to see.
+              So we walk Susie home & it's no surprise that Susie lives full
+              time in the Dark World. From what's implied, if I could go to a
+              place where people genuinely loved me & my parents wouldn't come
+              searching...I would. I really empathize with that. Plus seeing the
+              montage of her getting things ready for Noelle because she believe
+              including her could help them fix this situation I thought was
+              precious. Though I'm scared after Rudy's accident how Noelle will
+              be. Whether doing something like that would do more harm than
+              good. Who knows, especially since after all that happened in 5 I
+              think Noelle is inclined to trust Susie & confide in her. But I
+              guess we'll have to see.
             </p>
             <p>
-              Now, to talk about Snowgrave. I refuse to do my own playthrough of it. It's pretty obvious that the actions are due to our influence &, for whatever Kris wants to happen in the main route, it's DEFINITELY not what you're doing/supposed to do in Snowgrave. Now this doesn't make me better than anyone else, obviously but...fuck man, I can't do that shit.
+              Now, to talk about Snowgrave. I refuse to do my own playthrough of
+              it. It's pretty obvious that the actions are due to our influence
+              &, for whatever Kris wants to happen in the main route, it's
+              DEFINITELY not what you're doing/supposed to do in Snowgrave. Now
+              this doesn't make me better than anyone else, obviously but...fuck
+              man, I can't do that shit.
             </p>
             <p>
-              Snowgrave in this chapter is incredibly short, which I thought was super cool. & for people not understanding why Noelle would do to this. Dawg. be so for real. We have been psychologically TORTURING THIS GIRL in 2 & 4 & you just think "maaan this is Chara's fault". DAWG. ANYWAY. It was super haunting. I actually drew a picture the day I watched someone play through it. I don't know if I'll post it? I don't want to spoil anyone so I might not. But like...dude. I really wonder if they died, went to another realm, if Dess did the same thing--& so on, there are so many questions I have.
+              Snowgrave in this chapter is incredibly short, which I thought was
+              super cool. & for people not understanding why Noelle would do to
+              this. Dawg. be so for real. We have been psychologically TORTURING
+              THIS GIRL in 2 & 4 & you just think "maaan this is Chara's fault".
+              DAWG. ANYWAY. It was super haunting. I actually drew a picture the
+              day I watched someone play through it. I don't know if I'll post
+              it? I don't want to spoil anyone so I might not. But like...dude.
+              I really wonder if they died, went to another realm, if Dess did
+              the same thing--& so on, there are so many questions I have.
             </p>
             <p>
-              I believe that's pretty much it? All & all a great chapter & I'm so glad we got back to back releases! I'm so anxious yet excited for the future & next year (supposedly) couldn't come sooner enough!
+              I believe that's pretty much it? All & all a great chapter & I'm
+              so glad we got back to back releases! I'm so anxious yet excited
+              for the future & next year (supposedly) couldn't come sooner
+              enough!
             </p>
           </details>
-          <img 
+          <img
             src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
             width="100%"
-            />
-            <h3>
-              <u>
-                THOUGHTS & THEORIES
-              </u>
-            </h3>
+          />
+          <h3>
+            <u> THOUGHTS & THEORIES </u>
+          </h3>
           <details closed="readmore">
             <summary>read more</summary>
             <p>
-              I've heard & seen a couple things. I've seen people say the picture Susie draws for Sans is the one that's in his drawer in the shed behind their house in Undertale. & It's not something you can skip, you HAVE to do it for BOTH routes, which I thought was interesting. I wouldn't be surprised if that was the case. Though as a hardcore Undertale fan I would I be a little disappointed...yes? Let me explain--I LOVE Undertale. I love all the fan theories & shit. I think it's more a 'awe, it's not that?' rather than BOO THIS IS A BAD IDEA. It would honestly be pretty neat to see where Undertale officially fits in the world or universe of Deltarune. 
+              I've heard & seen a couple things. I've seen people say the
+              picture Susie draws for Sans is the one that's in his drawer in
+              the shed behind their house in Undertale. & It's not something you
+              can skip, you HAVE to do it for BOTH routes, which I thought was
+              interesting. I wouldn't be surprised if that was the case. Though
+              as a hardcore Undertale fan I would I be a little
+              disappointed...yes? Let me explain--I LOVE Undertale. I love all
+              the fan theories & shit. I think it's more a 'awe, it's not that?'
+              rather than BOO THIS IS A BAD IDEA. It would honestly be pretty
+              neat to see where Undertale officially fits in the world or
+              universe of Deltarune.
             </p>
             <p>
-              I watched Saltydkdan play chapter 5 thus far (as of June 27th, 2026) & he brought up (I don't remember if he said this was his own theory or from someone else) that Undertale COULD BE a game Asriel was working on, on his computer. More of a little personal project where he put in people he knew IRL in the game & Undertale is a Dark World. Him bringing up the 10th anniversary stream for Undertale & how a little Noelle was in the game when why would a younger Noelle be in there when Noelle is obviously older? But he said it could be an older project since it's on the computer back at the house & how he put in people IRL but in the way he knew/remembered them. & as an older sibling myself, I honestly would put the younger version of my siblings in stuff. That's just how I see them, they're permanently those stinky little kids in my mind. I just thought that was a cool way to see it, & I wouldn't be too surprised if that was the case.
+              I watched Saltydkdan play chapter 5 thus far (as of June 27th,
+              2026) & he brought up (I don't remember if he said this was his
+              own theory or from someone else) that Undertale COULD BE a game
+              Asriel was working on, on his computer. More of a little personal
+              project where he put in people he knew IRL in the game & Undertale
+              is a Dark World. Him bringing up the 10th anniversary stream for
+              Undertale & how a little Noelle was in the game when why would a
+              younger Noelle be in there when Noelle is obviously older? But he
+              said it could be an older project since it's on the computer back
+              at the house & how he put in people IRL but in the way he
+              knew/remembered them. & as an older sibling myself, I honestly
+              would put the younger version of my siblings in stuff. That's just
+              how I see them, they're permanently those stinky little kids in my
+              mind. I just thought that was a cool way to see it, & I wouldn't
+              be too surprised if that was the case.
             </p>
             <p>
-              I also wonder if we'll see Asriel next chapter? With Asgore going missing it feels like that would be something that would happen. I know Toriel said at the beginning of 5 how she thought it might be fun to go early to pick him up & surprise him at his dorm (a personal nightmare as a college student myself) but it might this next one, it might be the one after the next...we might NEVER see Asriel because Toby likes pissing me off personally! /j
+              I also wonder if we'll see Asriel next chapter? With Asgore going
+              missing it feels like that would be something that would happen. I
+              know Toriel said at the beginning of 5 how she thought it might be
+              fun to go early to pick him up & surprise him at his dorm (a
+              personal nightmare as a college student myself) but it might this
+              next one, it might be the one after the next...we might NEVER see
+              Asriel because Toby likes pissing me off personally! /j
             </p>
             <p>
-              Also I don't know WHO I watched say this but they saw the code for the shelter in 5 & said "ISN'T THAT WHEN FRISK FELL INTO THE UNDERGROUND?!?!" Now, that would be FUCKING SICK. But. I want to remind everyone that we only got the year that Frisk fell into the underground. Futhermore, it's not even the correct year! Now, is this code a date? Yes, but I haven't seen anybody theorize what the significance is & why that, of all codes, would be one for the shelter? It's fascinating, & I'm so curious what people will rattle around as we wait.
+              Also I don't know WHO I watched say this but they saw the code for
+              the shelter in 5 & said "ISN'T THAT WHEN FRISK FELL INTO THE
+              UNDERGROUND?!?!" Now, that would be FUCKING SICK. But. I want to
+              remind everyone that we only got the year that Frisk fell into the
+              underground. Futhermore, it's not even the correct year! Now, is
+              this code a date? Yes, but I haven't seen anybody theorize what
+              the significance is & why that, of all codes, would be one for the
+              shelter? It's fascinating, & I'm so curious what people will
+              rattle around as we wait.
             </p>
             <p>
-              I also hope this next chapter we learn more about Dess. Does everyone say this? Yes, but I don't give a fuck. Originality isn't real. I NEED TO KNOW WHAT HAPPENED TO HER!!! Especially with what happens in this chapter in Snowgrave, we HAVE TO LEARN SOMETHING! I'M GOING GODDAMN CRAZY!!
+              I also hope this next chapter we learn more about Dess. Does
+              everyone say this? Yes, but I don't give a fuck. Originality isn't
+              real. I NEED TO KNOW WHAT HAPPENED TO HER!!! Especially with what
+              happens in this chapter in Snowgrave, we HAVE TO LEARN SOMETHING!
+              I'M GOING GODDAMN CRAZY!!
             </p>
             <p>
-              Plus with the route you have to take in 3 to get the shadow mantle, I thought it was curious how it's supposed to mirror the trajectory of the Snowgrave route. I really think that Noelle might die as a result of them going in the lake since she's technically "used up" along with the ice key. Which I would HATE to be the case but...I mean, if it wasn't then what was the point of it?
+              Plus with the route you have to take in 3 to get the shadow
+              mantle, I thought it was curious how it's supposed to mirror the
+              trajectory of the Snowgrave route. I really think that Noelle
+              might die as a result of them going in the lake since she's
+              technically "used up" along with the ice key. Which I would HATE
+              to be the case but...I mean, if it wasn't then what was the point
+              of it?
             </p>
             <p>
-              I just want Ralsei, Susie, & Noelle to be happy, man. Kris deserves what karma they get for all this shit. Like I get they're probably doing all this to get Dess back, but that shouldn't come at the expense of people that care about you. Though I'm sure they'd be like I'd have to care about them at all to care (because teenagers will be teenagers) but I hope that makes sense.
+              I just want Ralsei, Susie, & Noelle to be happy, man. Kris
+              deserves what karma they get for all this shit. Like I get they're
+              probably doing all this to get Dess back, but that shouldn't come
+              at the expense of people that care about you. Though I'm sure
+              they'd be like I'd have to care about them at all to care (because
+              teenagers will be teenagers) but I hope that makes sense.
             </p>
           </details>
-          <img 
+          <img
             src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
             width="100%"
-            />
+          />
+          <p>Anyway, that's pretty much it!!</p>
           <p>
-            Anyway, that's pretty much it!!
+            If you guys wanna let me know YOUR thoughts on Deltarune so
+            far...um...email me? send me mail through carrier pigeon? I jest,
+            but since I don't want anyone to get spoiled email is probably the
+            best right now. Or Discord if we're mutuals on Discord! My email is
+            <u>nogginzmart@protonmail.com</u>! Send me as much or as little as
+            you want, I really don't mind! Or just say I smell. then I'll have
+            something to giggle at.
           </p>
           <p>
-            If you guys wanna let me know YOUR thoughts on Deltarune so far...um...email me? send me mail through carrier pigeon? I jest, but since I don't want anyone to get spoiled email is probably the best right now. Or Discord if we're mutuals on Discord! My email is <u>nogginzmart@protonmail.com</u>! Send me as much or as little as you want, I really don't mind! Or just say I smell. then I'll have something to giggle at.
+            Also I apologize if my way of review & analysis is...rough, this was
+            more of a stream of consciousness rather than anything super
+            critical or formal. I just wanted to get my thoughts out there & for
+            you guys to maybe give me your thoughts, too! Deltarune is really
+            near & dear to my heart, so I'd love to hear what you guys that feel
+            the same have to say, too!
           </p>
           <p>
-            Also I apologize if my way of review & analysis is...rough, this was more of a stream of consciousness rather than anything super critical or formal. I just wanted to get my thoughts out there & for you guys to maybe give me your thoughts, too! Deltarune is really near & dear to my heart, so I'd love to hear what you guys that feel the same have to say, too! 
+            Anyway, July is coming up & I may be preoccupied with Artfight. I'll
+            definitely try to post what I draw for the event (if the creator
+            allows it) on here so you guys can see what I get up to! Otherwise,
+            if you're interested & have an account on there, my Artfight user is
+            <a href="https://artfight.net/~nogginzmart"
+              >https://artfight.net/~nogginzmart</a
+            >
+            .
           </p>
           <p>
-            Anyway, July is coming up & I may be preoccupied with Artfight. I'll definitely try to post what I draw for the event (if the creator allows it) on here so you guys can see what I get up to! Otherwise, if you're interested & have an account on there, my Artfight user is <a href="https://artfight.net/~nogginzmart">https://artfight.net/~nogginzmart</a> .
+            I have my hitlist set up so I hope to get to most of them this
+            year!! I'm really excited to see what others cook up for me as well!
+            I've made a lot of friends being a menace in the Discord & joined
+            the infamous Johns so maybe some of my fellow Johns will send me
+            art! But that's not the goal of it, it's to give people silly art &
+            improve your skills! Branch out of your comfort zone! & Honestly
+            that's what I love most about it, it's making people happy.
           </p>
           <p>
-            I have my hitlist set up so I hope to get to most of them this year!! I'm really excited to see what others cook up for me as well! I've made a lot of friends being a menace in the Discord & joined the infamous Johns so maybe some of my fellow Johns will send me art! But that's not the goal of it, it's to give people silly art & improve your skills! Branch out of your comfort zone! & Honestly that's what I love most about it, it's making people happy.
-          </p>
-          <p>
-            Well, that's all I really have to say!! You guys have a great rest of your day & I'll catch you on the flipside! 
+            Well, that's all I really have to say!! You guys have a great rest
+            of your day & I'll catch you on the flipside!
             <img
               src="https://nogginzmart.neocities.org/catbox%20aint%20working/blog/tumblr_19c8ce6c66c3f97b9705b9a4842fed8a_b0253cdf_250.webp"
               width="30px"
@@ -563,78 +1442,174 @@
               src="https://nogginzmart.neocities.org/catbox%20aint%20working/blog/tumblr_e3c2586e60b7b943b1a8a0cc76d3c2e8_95bcff8c_75.webp"
               width="30px"
             />
-            Happy Pride Month, Everyone! 
+            Happy Pride Month, Everyone!
             <img
               src="https://nogginzmart.neocities.org/catbox%20aint%20working/blog/tumblr_e3c2586e60b7b943b1a8a0cc76d3c2e8_95bcff8c_75.webp"
               width="30px"
             />
           </h2>
           <p>
-            June has come back around again & I wanted to wish everyone a lovely & safe pride month! I don't know what percent of you are queer but let's be honest it HAS to be more than half. I mean...come on...you come to MY page LMAO. 
+            June has come back around again & I wanted to wish everyone a lovely
+            & safe pride month! I don't know what percent of you are queer but
+            let's be honest it HAS to be more than half. I mean...come on...you
+            come to MY page LMAO.
           </p>
           <p>
-            I hope, wherever you all are, that you're able to celebrate in your own ways. Even if it's just like me & you sit at home & feel good about being gay & trans for a change. That you have friends & family/found family around you that love, care about you, & feel safe around. I know, as someone who's in the Southern United States & has been here my entire life thus far, it feels like things have backpedaled & tensions are high when it comes to being who we are & how we exist. 
+            I hope, wherever you all are, that you're able to celebrate in your
+            own ways. Even if it's just like me & you sit at home & feel good
+            about being gay & trans for a change. That you have friends &
+            family/found family around you that love, care about you, & feel
+            safe around. I know, as someone who's in the Southern United States
+            & has been here my entire life thus far, it feels like things have
+            backpedaled & tensions are high when it comes to being who we are &
+            how we exist.
           </p>
           <p>
-            & Not just for queer people, trans people are experiencing a constant onslaught of ridicule & lesgislation thrown our way. Not to mention the rise in hate crimes & insecurity when it comes to how us just...being ourselves will impact things such as housing, employment, & potential assistance. 
+            & Not just for queer people, trans people are experiencing a
+            constant onslaught of ridicule & lesgislation thrown our way. Not to
+            mention the rise in hate crimes & insecurity when it comes to how us
+            just...being ourselves will impact things such as housing,
+            employment, & potential assistance.
           </p>
           <p>
-            Now isn't the time for infighting. Now isn't the time to be pointing fingers at one another when the problem is outside the house. Everyone experiences being queer & trans in their own, beautiful ways. The beauty of it all is that these boundaries are arbitrary. I know it might feel cathartic to have someone to rant about, to not personally agree with how someone expresses themselves, but at the end of the day...what does this ranting get you? Does this change how the world looks? Does this bring you & other queer/trans people remotely closer? 
+            Now isn't the time for infighting. Now isn't the time to be pointing
+            fingers at one another when the problem is outside the house.
+            Everyone experiences being queer & trans in their own, beautiful
+            ways. The beauty of it all is that these boundaries are arbitrary. I
+            know it might feel cathartic to have someone to rant about, to not
+            personally agree with how someone expresses themselves, but at the
+            end of the day...what does this ranting get you? Does this change
+            how the world looks? Does this bring you & other queer/trans people
+            remotely closer?
           </p>
           <p>
-            Humans are...notoriously opinionated, I get it, but I just want to remind you all that...who gives a fuck? Like seriously--you're criticizing people who you'll probably NEVER meet in person. Let alone if you see them in person, don't you think they're not already experiencing hate from people who already DON'T like queer/trans people? 
-          </p>
-          <p>  
-            This is not to disregard intersectionality, though. For example, I benefit from being white, Cis, White gay men benefit from being cis & white, bisexual women benefit from their proximity to men & "straight-passing" relationships, & so on & so forth. Yes, those are very important to understand, acknowledge, & people should want to learn more on how their position in the world impacts others & the societal advantages they get from how they're perceived. 
-          </p>
-          <p>
-            Though education shouldn't come at the expense of alienating your community. From pushing others away from what community they have. Because at the end of the day, they fucking HAAAATE us right now. It seems like everyday I see SOMETHING SOMEWHERE about restrictions & legislation. Especially as someone who likes being politically aware, I can't lie & say I haven't felt utterly hopeless. 
-          </p>
-          <p>
-            I can't say my experience right now is universal, because some people feel connected in their communities & have people to turn to in a moment of need. I've always struggled with starting & maintaining friendships in real life. Social settings...stress me out. I always feel like I'm an alien in a room full of people who KNOW I'm an alien. That I'll watch & listen to people talk but never understand how to do it myself. & people I've tried to be friends with either fizzle out or they weren't who I thought they were. It's exhausting, upsetting, & has made all of this even more isolating. 
+            Humans are...notoriously opinionated, I get it, but I just want to
+            remind you all that...who gives a fuck? Like seriously--you're
+            criticizing people who you'll probably NEVER meet in person. Let
+            alone if you see them in person, don't you think they're not already
+            experiencing hate from people who already DON'T like queer/trans
+            people?
           </p>
           <p>
-            I'm sure some of you can relate to family...not being the best or the most supportive. I have a sister who cares, but otherwise the rest of them are willfully ignorant & part of the problem. I get so angry every time I think about their reactions to things, how they treat me, & how complicit they are in aspects that are making my life more unbearable. & when there's few other people you have to turn to in a moment or crisis or...none at all, it feels like everything is against you. 
+            This is not to disregard intersectionality, though. For example, I
+            benefit from being white, Cis, White gay men benefit from being cis
+            & white, bisexual women benefit from their proximity to men &
+            "straight-passing" relationships, & so on & so forth. Yes, those are
+            very important to understand, acknowledge, & people should want to
+            learn more on how their position in the world impacts others & the
+            societal advantages they get from how they're perceived.
           </p>
           <p>
-            Just know that you AREN'T alone. That you're not the only one angry, frustrated, hopeless, & so on & so forth right now. 
+            Though education shouldn't come at the expense of alienating your
+            community. From pushing others away from what community they have.
+            Because at the end of the day, they fucking HAAAATE us right now. It
+            seems like everyday I see SOMETHING SOMEWHERE about restrictions &
+            legislation. Especially as someone who likes being politically
+            aware, I can't lie & say I haven't felt utterly hopeless.
           </p>
           <p>
-            They want us to be scared & try to blend in. Us being scared is how they get what they want. Assimilation & the eradication of these identities entirely. Now is the time, more than ever, to be soooo fucking annoying. To support your local communities, to keep peers safe when tensions arise, & advocate that we aren't going anywhere. 
+            I can't say my experience right now is universal, because some
+            people feel connected in their communities & have people to turn to
+            in a moment of need. I've always struggled with starting &
+            maintaining friendships in real life. Social settings...stress me
+            out. I always feel like I'm an alien in a room full of people who
+            KNOW I'm an alien. That I'll watch & listen to people talk but never
+            understand how to do it myself. & people I've tried to be friends
+            with either fizzle out or they weren't who I thought they were. It's
+            exhausting, upsetting, & has made all of this even more isolating.
           </p>
           <p>
-            & I want to say thank you to everyone I've met on here & what internet friends I have. I would rather DIE than actually talk about stuff plaguing my mind, but you all have made things less unbearable & gives me hope there are people out there who care & are just as silly as I am. I have things to look forward to, people I like hearing from, & I've felt a lot less alone. & I hope I bring some light into your lives & make things a whole lot less shitty, too. 
+            I'm sure some of you can relate to family...not being the best or
+            the most supportive. I have a sister who cares, but otherwise the
+            rest of them are willfully ignorant & part of the problem. I get so
+            angry every time I think about their reactions to things, how they
+            treat me, & how complicit they are in aspects that are making my
+            life more unbearable. & when there's few other people you have to
+            turn to in a moment or crisis or...none at all, it feels like
+            everything is against you.
           </p>
           <p>
-            Now I'm going to look at my code & call it homophobic when it doesn't do what it's supposed to.
+            Just know that you AREN'T alone. That you're not the only one angry,
+            frustrated, hopeless, & so on & so forth right now.
           </p>
-          <img 
+          <p>
+            They want us to be scared & try to blend in. Us being scared is how
+            they get what they want. Assimilation & the eradication of these
+            identities entirely. Now is the time, more than ever, to be soooo
+            fucking annoying. To support your local communities, to keep peers
+            safe when tensions arise, & advocate that we aren't going anywhere.
+          </p>
+          <p>
+            & I want to say thank you to everyone I've met on here & what
+            internet friends I have. I would rather DIE than actually talk about
+            stuff plaguing my mind, but you all have made things less unbearable
+            & gives me hope there are people out there who care & are just as
+            silly as I am. I have things to look forward to, people I like
+            hearing from, & I've felt a lot less alone. & I hope I bring some
+            light into your lives & make things a whole lot less shitty, too.
+          </p>
+          <p>
+            Now I'm going to look at my code & call it homophobic when it
+            doesn't do what it's supposed to.
+          </p>
+          <img
             src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
             width="100%"
           />
           <p>
-            On a lighter note, how did you guys find out you were gay/trans? 
+            On a lighter note, how did you guys find out you were gay/trans?
           </p>
           <p>
-            I came out as gay at 10--I was in love with my best friend (we compared ourselves to Undyne & Alphys from Undertale because we were silly) & it's funny thinking back on it. Especially since we never...officially broke up (Crow if you're out there where's the child support /j /j). Though I remember being even younger & I was like '...it would be SOOO crazy if they liked me. like...super crazy', but then stopping the train of thought because girls (at the time girl) can't be together nawww. 
+            I came out as gay at 10--I was in love with my best friend (we
+            compared ourselves to Undyne & Alphys from Undertale because we were
+            silly) & it's funny thinking back on it. Especially since we
+            never...officially broke up (Crow if you're out there where's the
+            child support /j /j). Though I remember being even younger & I was
+            like '...it would be SOOO crazy if they liked me. like...super
+            crazy', but then stopping the train of thought because girls (at the
+            time girl) can't be together nawww.
           </p>
           <p>
-            Plus I got called a lesbian on the bus after staring at a girl for too long in 4th grade. Ironic. 
+            Plus I got called a lesbian on the bus after staring at a girl for
+            too long in 4th grade. Ironic.
           </p>
           <p>
-            I can't remembered what spurred me to realize I was trans? That period in my life is...incredibly fuzzy, unfortunately. Though I was a trans man at first then went to nonbinary, I believe, by the end of middle school. & That's around the time I went fully as Lee & have been ever since. 
+            I can't remembered what spurred me to realize I was trans? That
+            period in my life is...incredibly fuzzy, unfortunately. Though I was
+            a trans man at first then went to nonbinary, I believe, by the end
+            of middle school. & That's around the time I went fully as Lee &
+            have been ever since.
           </p>
           <p>
-            I will say I have jumped around sexuality labels--I was Bi, then Bi Ace, then Pan, & now Lesbian & Demiromantic/sexual. It took a whiiiile for me to stop trying to say I liked men. I do not. At all. Compulsory heterosexuality is real, guys LOL. 
+            I will say I have jumped around sexuality labels--I was Bi, then Bi
+            Ace, then Pan, & now Lesbian & Demiromantic/sexual. It took a
+            whiiiile for me to stop trying to say I liked men. I do not. At all.
+            Compulsory heterosexuality is real, guys LOL.
           </p>
           <p>
-            I used to joke that I have a pretty linear journey when it came to who I was. By the time I was in highschool I...pretty much was who I am now. Could it be the autism? Could it be I had nothing else better to do than work on myself? Who knows--but it's fun seeing people going through their own journeys &...totally not being jealous of the cool names people come up with. I joke "List of names I could've called myself instead of Lee". I love my name, don't get me wrong, but people out whimsy me & I can't help but feel competitive LMAO! 
+            I used to joke that I have a pretty linear journey when it came to
+            who I was. By the time I was in highschool I...pretty much was who I
+            am now. Could it be the autism? Could it be I had nothing else
+            better to do than work on myself? Who knows--but it's fun seeing
+            people going through their own journeys &...totally not being
+            jealous of the cool names people come up with. I joke "List of names
+            I could've called myself instead of Lee". I love my name, don't get
+            me wrong, but people out whimsy me & I can't help but feel
+            competitive LMAO!
           </p>
           <p>
-            Well, that's pretty much all I had to say!! I'll be doing a lot of work for preparing for Artfight in July &...working, really (bitch needs money). I'll definitely be around & working on little things here & there. Hopefully I'll actually get to working on spinnys this month...or not! We'll see!!
+            Well, that's pretty much all I had to say!! I'll be doing a lot of
+            work for preparing for Artfight in July &...working, really (bitch
+            needs money). I'll definitely be around & working on little things
+            here & there. Hopefully I'll actually get to working on spinnys this
+            month...or not! We'll see!!
           </p>
           <p>
-            Happy Pride, guys, & I'll catch you on the flipside! <img src="https://nogginzmart.neocities.org/catbox%20aint%20working/blog/tumblr_f9482d0b71426e7dbcfb02f74f2d9204_f7c742bb_75.webp" width="30px;">
+            Happy Pride, guys, & I'll catch you on the flipside!
+            <img
+              src="https://nogginzmart.neocities.org/catbox%20aint%20working/blog/tumblr_f9482d0b71426e7dbcfb02f74f2d9204_f7c742bb_75.webp"
+              width="30px;"
+            />
           </p>
           <section class="tags">
             <a href="personal">#personal</a>
@@ -647,102 +1622,173 @@
             @lee-nogginzmart <time>05/07/2026, 1:42pm</time>
           </div>
           <h2>
-            <img 
+            <img
               src="https://nogginzmart.neocities.org/catbox%20aint%20working/blog/tumblr_ec1d8ae17a0a242ff35b06781f9c58ac_dc2c9bb3_250.webp"
-              width="30px" 
+              width="30px"
             />
-              HOWDY THERE!
-            <img 
-              src="https://nogginzmart.neocities.org/catbox%20aint%20working/blog/tumblr_ec1d8ae17a0a242ff35b06781f9c58ac_dc2c9bb3_250.webp" 
-              width="30px" 
+            HOWDY THERE!
+            <img
+              src="https://nogginzmart.neocities.org/catbox%20aint%20working/blog/tumblr_ec1d8ae17a0a242ff35b06781f9c58ac_dc2c9bb3_250.webp"
+              width="30px"
             />
           </h2>
           <p>
-            <i>
-              church bells ring dramatically
-            </i><br>
-            THE SEMESTER!! IS!! OVERRRR!!! I AM FREE FROM MY SUFFERING!!<br>
+            <i> church bells ring dramatically </i><br />
+            THE SEMESTER!! IS!! OVERRRR!!! I AM FREE FROM MY SUFFERING!!<br />
             (for a couple of months but we're not going to talk about that)
           </p>
           <p>
-            It's kinda crazy to think about how over the span of this school year, this website has grown & changed so much. Especially since I started it a week or so before I left to move into my apartment & start the Fall semester.
+            It's kinda crazy to think about how over the span of this school
+            year, this website has grown & changed so much. Especially since I
+            started it a week or so before I left to move into my apartment &
+            start the Fall semester.
           </p>
           <p>
-            I just wanna say how grateful I am for all the people I've met & the help I've gotten to make this site so much better & interesting (not to mention less of an eyesore). For a little while I felt lonely out here & really thought about whether this was something worth the constant frustration & maintenance. Though time & time again I was reminded why I love learning & continuing to improve. 
+            I just wanna say how grateful I am for all the people I've met & the
+            help I've gotten to make this site so much better & interesting (not
+            to mention less of an eyesore). For a little while I felt lonely out
+            here & really thought about whether this was something worth the
+            constant frustration & maintenance. Though time & time again I was
+            reminded why I love learning & continuing to improve.
           </p>
           <p>
-            I'm kinda a chronic...project abandoner. I get bored, frustrated, or discouraged & go off to do something else. I've always done that. But this isn't like social media & I don't have the insatiable need to see that people are seeing what I make & I can just...put it out there. Because I like it & I put effort into it. Like my own...fridge on the internet & I put up things sometimes. 
+            I'm kinda a chronic...project abandoner. I get bored, frustrated, or
+            discouraged & go off to do something else. I've always done that.
+            But this isn't like social media & I don't have the insatiable need
+            to see that people are seeing what I make & I can just...put it out
+            there. Because I like it & I put effort into it. Like my
+            own...fridge on the internet & I put up things sometimes.
           </p>
           <p>
-            & school year hasn't been the easiest. I failed macroeconomics during the Fall & I failed Accounting 2 in the spring. I've been so frustrated by it all & even though it's something I want to do, doing this has really helped me in not feeling like...an absolute failure. Not to mention personal shit & having to tough through it. I couldn't be more thankful to have this website & have put the effort to make it awesome & cool & evil & gay LOL you get the point. 
+            & school year hasn't been the easiest. I failed macroeconomics
+            during the Fall & I failed Accounting 2 in the spring. I've been so
+            frustrated by it all & even though it's something I want to do,
+            doing this has really helped me in not feeling like...an absolute
+            failure. Not to mention personal shit & having to tough through it.
+            I couldn't be more thankful to have this website & have put the
+            effort to make it awesome & cool & evil & gay LOL you get the point.
           </p>
           <p>
-            Now I may have one more final to get done today, I can brush the dirt off my hands & say I've made it through another school year without throwing myself off a parking garage. Which I would say is an accomplishment! Despite the most <b>INCOMPETENT PROFESSORS OH MY FUCKING GOURRRRDD UUUGGGHHDSKALSDFJA</b>
+            Now I may have one more final to get done today, I can brush the
+            dirt off my hands & say I've made it through another school year
+            without throwing myself off a parking garage. Which I would say is
+            an accomplishment! Despite the most
+            <b
+              >INCOMPETENT PROFESSORS OH MY FUCKING GOURRRRDD
+              UUUGGGHHDSKALSDFJA</b
+            >
           </p>
-          <img 
+          <img
             src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
             width="100%"
           />
           <p>
-            "But Lee, now that the school year is over, what are you planning to do in the meantime?"
-            <br>
-            I'm so glad you...probably didn't ask that question, but I'd be more than eager to answer!
+            "But Lee, now that the school year is over, what are you planning to
+            do in the meantime?"
+            <br />
+            I'm so glad you...probably didn't ask that question, but I'd be more
+            than eager to answer!
           </p>
           <p>
-            I will still be working because I'm #employed. I do have some days & weekends throughout the summer I plan to take off work for doctor's appointments & trips but otherwise I'll consistently be working throughout the summer. 
+            I will still be working because I'm #employed. I do have some days &
+            weekends throughout the summer I plan to take off work for doctor's
+            appointments & trips but otherwise I'll consistently be working
+            throughout the summer.
           </p>
           <p>
-            Now with nothing really...going on during the summer at work I'll probably be doing a lot of working on the site & maybe adding things I didn't have time to during the semester! Most of which being art. I've been working on remaking Willow's spinny & I believe it's done but I just have to upload it. Plus I've got profile pics for the last 2 characters I plan adding to the DTTKIF section on the OC page!
+            Now with nothing really...going on during the summer at work I'll
+            probably be doing a lot of working on the site & maybe adding things
+            I didn't have time to during the semester! Most of which being art.
+            I've been working on remaking Willow's spinny & I believe it's done
+            but I just have to upload it. Plus I've got profile pics for the
+            last 2 characters I plan adding to the DTTKIF section on the OC
+            page!
           </p>
           <p>
-            I will ALSO be preparing my Artfight profile for Artfight in July!! I've already done some housekeeping & working on the new connections feature (I posted a little message about it on the activity feed for the...5 of you that liked it LMAO)! 
+            I will ALSO be preparing my Artfight profile for Artfight in July!!
+            I've already done some housekeeping & working on the new connections
+            feature (I posted a little message about it on the activity feed for
+            the...5 of you that liked it LMAO)!
           </p>
           <p>
-            When it gets closer to the season I'll probably put something on my homepage linking to my Artfight for those interested! I also have my site linked on my Artfight page, too! (though obviously specified for 18+ users) 
+            When it gets closer to the season I'll probably put something on my
+            homepage linking to my Artfight for those interested! I also have my
+            site linked on my Artfight page, too! (though obviously specified
+            for 18+ users)
           </p>
           <p>
-            I am pretty excited for this season! this'll be my second season joining & I hope I get to make more friends & get to do a lot more engagement! I kinda died out halfway through July last season because I was doing like...several defenses & attacks a day (you know, like a mad man & what you're NOT supposed to do). Sooo I'm going to try to be better at pacing myself!
+            I am pretty excited for this season! this'll be my second season
+            joining & I hope I get to make more friends & get to do a lot more
+            engagement! I kinda died out halfway through July last season
+            because I was doing like...several defenses & attacks a day (you
+            know, like a mad man & what you're NOT supposed to do). Sooo I'm
+            going to try to be better at pacing myself!
           </p>
           <p>
-            sooo for those that are starting early in preparing, feel free to go check out my profile & keep an eye on it as we get closer to Artfight season!
+            sooo for those that are starting early in preparing, feel free to go
+            check out my profile & keep an eye on it as we get closer to
+            Artfight season!
           </p>
           <p>
             <a href="https://artfight.net/~nogginzmart">
               MY ARTFIGHT PROFILE!
             </a>
           </p>
-          <img 
+          <img
             src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
             width="100%"
           />
           <p>
-            Speaking more about the website & it's more recent changes, do you guys like them? I thought after redoing my About Me page, I really liked the most engaging cosmetic aspects I played with on that page! Sooo the rest of the website had to be infected with it, obviously! 
+            Speaking more about the website & it's more recent changes, do you
+            guys like them? I thought after redoing my About Me page, I really
+            liked the most engaging cosmetic aspects I played with on that page!
+            Sooo the rest of the website had to be infected with it, obviously!
           </p>
           <p>
-            I just recently added those features to my Random directory--taking it so the buttons pop out & look cool! Plus I'm sure you guys might've not seem...half the title functions I put on different pictures on my pages, so I think the tooltip stuff really helps in conveying my thoughts rather than the tiny title function that can be missed pretty easily.
+            I just recently added those features to my Random directory--taking
+            it so the buttons pop out & look cool! Plus I'm sure you guys
+            might've not seem...half the title functions I put on different
+            pictures on my pages, so I think the tooltip stuff really helps in
+            conveying my thoughts rather than the tiny title function that can
+            be missed pretty easily.
           </p>
           <p>
-            Also I'm SO glad I changed the To Do list. I was kinda neglecting it because of how it looked before because the goals were really broad. Though now they're specific & shit I...really need to get done LMAO! I also like showing off what I've already done & people can look at that! Idk I just think it's cool!
+            Also I'm SO glad I changed the To Do list. I was kinda neglecting it
+            because of how it looked before because the goals were really broad.
+            Though now they're specific & shit I...really need to get done LMAO!
+            I also like showing off what I've already done & people can look at
+            that! Idk I just think it's cool!
           </p>
           <p>
-            Also...I don't plan on removing Chattable? I'm aware of the kinda odd state it's in right now but it still functions. It's just the best option out there where I don't have to pay for it & it's INCREDIBLY customizable. Plus I like supporting such a cool, independent project! & don't be afraid to use it yourselves! I love hearing anything, even the most stupid & silly responses! There are plenty of emojis, too, so go wild!
+            Also...I don't plan on removing Chattable? I'm aware of the kinda
+            odd state it's in right now but it still functions. It's just the
+            best option out there where I don't have to pay for it & it's
+            INCREDIBLY customizable. Plus I like supporting such a cool,
+            independent project! & don't be afraid to use it yourselves! I love
+            hearing anything, even the most stupid & silly responses! There are
+            plenty of emojis, too, so go wild!
           </p>
           <p>
-            As of today I made it so the backgrounds on most pages don't scroll with you. They just stay put. Which...I wish I did a whole lot earlier buuuut oops! I guess I can't be awesome & cool ALL the time!
+            As of today I made it so the backgrounds on most pages don't scroll
+            with you. They just stay put. Which...I wish I did a whole lot
+            earlier buuuut oops! I guess I can't be awesome & cool ALL the time!
           </p>
           <p>
-            My brain is starting to flatline, so I think that's all I'll share for now. Either not enough caffeine or I'm just that tiredddd
+            My brain is starting to flatline, so I think that's all I'll share
+            for now. Either not enough caffeine or I'm just that tiredddd
           </p>
-          <img 
+          <img
             src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
             width="100%"
           />
           <p>
-            well, here's to a great summer & hopefully the next time I make a blog post won't be a month from now! but until then! See you guys around!
-             <img 
+            well, here's to a great summer & hopefully the next time I make a
+            blog post won't be a month from now! but until then! See you guys
+            around!
+            <img
               src="https://nogginzmart.neocities.org/catbox%20aint%20working/blog/tumblr_66508f5138ebb93cac22292aa04c96b6_4fab963a_250.webp"
               width="30px"
-          />
+            />
           </p>
           <section class="tags">
             <a href="personal">#personal</a>
@@ -756,70 +1802,120 @@
             @lee-nogginzmart <time>04/07/2026, 6:30pm</time>
           </div>
           <h2>
-            <img src="https://files.catbox.moe/n2crc9.webp" width="30px" /> HELLO OUT THEEERE!! 
+            <img src="https://files.catbox.moe/n2crc9.webp" width="30px" />
+            HELLO OUT THEEERE!!
             <img src="https://files.catbox.moe/n2crc9.webp" width="30px" />
           </h2>
+          <p>I LIIIIIIIVE!! (barely)</p>
           <p>
-            I LIIIIIIIVE!! (barely)
+            I didn't even realize the last blog post I had was
+            <i>fucking February</i>. Though it's apparent that hasn't been the
+            last time I've interacted with you all. I've been doing a lot of
+            revamping & we've had a couple more pages added since then!!
           </p>
           <p>
-            I didn't even realize the last blog post I had was <i>fucking February</i>. Though it's apparent that hasn't been the last time I've interacted with you all. I've been doing a lot of revamping & we've had a couple more pages added since then!!
+            I also changed the To Do list to be a little more...accurate? like
+            you can see more specific things I'm wanting to do & currently
+            trying to get done. Also I KNOW A LOT OF THE WORK I DO IT ON MY
+            HOMEPAGE!! I'M SORRY! I mean it's like...the face of my page. You'd
+            want it to look nice, wouldn't you??? Plus I'm really happy with how
+            it looks right now. Perfectly maximalist lol
           </p>
           <p>
-            I also changed the To Do list to be a little more...accurate? like you can see more specific things I'm wanting to do & currently trying to get done. Also I KNOW A LOT OF THE WORK I DO IT ON MY HOMEPAGE!! I'M SORRY! I mean it's like...the face of my page. You'd want it to look nice, wouldn't you??? Plus I'm really happy with how it looks right now. Perfectly maximalist lol
+            As of right now I'm working on getting the autoplaying music OUT OF
+            HERE & putting audio players on every page. I personally never
+            minded the autoplaying but I understand why others would erm...find
+            it annoying lol. Sooo that's why I'm working on it!
           </p>
           <p>
-            As of right now I'm working on getting the autoplaying music OUT OF HERE & putting audio players on every page. I personally never minded the autoplaying but I understand why others would erm...find it annoying lol. Sooo that's why I'm working on it! 
-          </p>
-          <p>
-            also, as I'm writing this, I'm thinking of revamping my about me page as well. Mostly because I want it to reflect me rather than being an extension of the homepage. I just feel like it could look a lot better. Plus, other than the homepage, it's one of the oldest pages on my site. So I think it deserves a revamp after all this time honing thy skills!
-          </p>
-          <img 
-            src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
-            width="100%"
-          />
-          <p>
-            Also, I've been having lots of fun meeting other webmasters! (hello guys from the Web Weavers Discord) They've really been a big help in providing resources, advice, & also just being a fun group of guys that love their quirky little websites!! It's been a while since I've had so much fun, especially with others. So I couldn't be more grateful to have been asked to join by Ghostk.id. Not to mention just finding people out in the Neocities wild & adding them to my site button collection on my homepage! Everyone I've met thus far have been so nice!
-          </p>
-          <p>
-            I'm also looking forward to Art Fight this year!! I need to figure out where I want to link my profile on there, but I've adjusted my profile & thinking of what I'm wanting to do with my references. I need to update some things & also see how many more OC's I can add before the season starts. but this is MY summer!! We're getting shit DONE!!
-          </p>
-          <p>
-            Also I've made profile pics for the rest of the OC's for my main story. It's just a matter of making their pages. Not to mention catching up on spinnys. Though that's DEFINITELY going to be a chore. So I don't see myself pumping them out like hotcakes once I get some free time. Especially since I'll still be working. 
-          </p>
-          <img 
-            src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
-            width="100%"
-          />
-          <p>
-            As for my super exciting everyday life as of late, <i>please free me from the prison that is university</i>. I AM EXHAUSTED!!! I HAVE WANTED NOTHING MORE THAN TO SIT IN MY APARTMENT & ROT AWAY!!! It's not like I'm not...HAPPY to be in university BUT...it's been a ROUGH semester, to put it simply. Now to be fair I have been not the most dedicated when it comes to studying, but I am the WORST studier. If I can think I can get away with it, I will try (this always comes back to bite me in the end). Sooo I'm kinda holding on by the skin of my teeth! I meet with my advisor Thursday so I can discuss what classes I'll be taking next semester, & I have to schedule an exam that I have to take before I proceed in my major, but FUUUUUUCK IT'S THE LAST THING I WANT TO THINK ABOUT THIS VERY SECOND!!! 
-          </p>
-          <p>
-            Anyway yes I do need a break! & I appreciate you all being here with me through these TRYING times! Because there is nothing I want more than to walk straight into the ocean! 
-          </p>
-          <p>
-            Get a degree but at what cost
-          </p>
-          <img 
-            src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
-            width="100%"
-          />
-          <p>
-            Also I have absolutely no clue if I mentioned it but I've been working at a new job for about a month or 2! & because of my rapidly dwindling free time I finally dropped my dorm job! We're moving up in the world, guys!! No longer will I just be making 10 dollars an hour! now! it's! 13! (I'll take the wins where I can get it LMAO)
-          </p>
-          <p>
-            Plus I can work there over the summer CONSISTENTLY compared to the dorm job. Rather than the "you know whenever we need you BITCH I NEED MONEY" like! you know! my dorm job! Plus bitch has to pay rent SOOOO
+            also, as I'm writing this, I'm thinking of revamping my about me
+            page as well. Mostly because I want it to reflect me rather than
+            being an extension of the homepage. I just feel like it could look a
+            lot better. Plus, other than the homepage, it's one of the oldest
+            pages on my site. So I think it deserves a revamp after all this
+            time honing thy skills!
           </p>
           <img
             src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
             width="100%"
           />
           <p>
-            ANYWAY that's pretty much it!! keep me in your thoughts as I suffer through these last few weeks of pain. I'm looking forward to getting. shit. DONE!! TILL NEXT TIME GAMERS!!! 
-            <img 
-              src="https://files.catbox.moe/8wuvob.webp"
-              width="30px"
-            />
+            Also, I've been having lots of fun meeting other webmasters! (hello
+            guys from the Web Weavers Discord) They've really been a big help in
+            providing resources, advice, & also just being a fun group of guys
+            that love their quirky little websites!! It's been a while since
+            I've had so much fun, especially with others. So I couldn't be more
+            grateful to have been asked to join by Ghostk.id. Not to mention
+            just finding people out in the Neocities wild & adding them to my
+            site button collection on my homepage! Everyone I've met thus far
+            have been so nice!
+          </p>
+          <p>
+            I'm also looking forward to Art Fight this year!! I need to figure
+            out where I want to link my profile on there, but I've adjusted my
+            profile & thinking of what I'm wanting to do with my references. I
+            need to update some things & also see how many more OC's I can add
+            before the season starts. but this is MY summer!! We're getting shit
+            DONE!!
+          </p>
+          <p>
+            Also I've made profile pics for the rest of the OC's for my main
+            story. It's just a matter of making their pages. Not to mention
+            catching up on spinnys. Though that's DEFINITELY going to be a
+            chore. So I don't see myself pumping them out like hotcakes once I
+            get some free time. Especially since I'll still be working.
+          </p>
+          <img
+            src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
+            width="100%"
+          />
+          <p>
+            As for my super exciting everyday life as of late,
+            <i>please free me from the prison that is university</i>. I AM
+            EXHAUSTED!!! I HAVE WANTED NOTHING MORE THAN TO SIT IN MY APARTMENT
+            & ROT AWAY!!! It's not like I'm not...HAPPY to be in university
+            BUT...it's been a ROUGH semester, to put it simply. Now to be fair I
+            have been not the most dedicated when it comes to studying, but I am
+            the WORST studier. If I can think I can get away with it, I will try
+            (this always comes back to bite me in the end). Sooo I'm kinda
+            holding on by the skin of my teeth! I meet with my advisor Thursday
+            so I can discuss what classes I'll be taking next semester, & I have
+            to schedule an exam that I have to take before I proceed in my
+            major, but FUUUUUUCK IT'S THE LAST THING I WANT TO THINK ABOUT THIS
+            VERY SECOND!!!
+          </p>
+          <p>
+            Anyway yes I do need a break! & I appreciate you all being here with
+            me through these TRYING times! Because there is nothing I want more
+            than to walk straight into the ocean!
+          </p>
+          <p>Get a degree but at what cost</p>
+          <img
+            src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
+            width="100%"
+          />
+          <p>
+            Also I have absolutely no clue if I mentioned it but I've been
+            working at a new job for about a month or 2! & because of my rapidly
+            dwindling free time I finally dropped my dorm job! We're moving up
+            in the world, guys!! No longer will I just be making 10 dollars an
+            hour! now! it's! 13! (I'll take the wins where I can get it LMAO)
+          </p>
+          <p>
+            Plus I can work there over the summer CONSISTENTLY compared to the
+            dorm job. Rather than the "you know whenever we need you BITCH I
+            NEED MONEY" like! you know! my dorm job! Plus bitch has to pay rent
+            SOOOO
+          </p>
+          <img
+            src="https://nogginzmart.neocities.org/catbox%20aint%20working/2y3hk7.jpg"
+            width="100%"
+          />
+          <p>
+            ANYWAY that's pretty much it!! keep me in your thoughts as I suffer
+            through these last few weeks of pain. I'm looking forward to
+            getting. shit. DONE!! TILL NEXT TIME GAMERS!!!
+            <img src="https://files.catbox.moe/8wuvob.webp" width="30px" />
           </p>
           <section class="tags">
             <a href="personal">#personal</a>
