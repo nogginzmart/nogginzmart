@@ -1,0 +1,557 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Legend of Zelda Four Swords Manga Shrine</title>
+    <link href="fourswords.css" rel="stylesheet" type="text/css" media="all" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <meta
+      property="og:title"
+      content="Legend of Zelda Four Swords Manga Shrine"
+    />
+    <meta
+      property="og:description"
+      content="put how you feel best describes the content of your shrine!"
+    />
+    <!--this would appear in a link that you send to a friend! I like it because it gives people context on the page before they click the link!-->
+    <link
+      rel="shortcut icon"
+      href="https://nogginzmart.discount/catbox%20aint%20working/fourswords/siteicon.png"
+      type="image/x-icon"
+    />
+    <!--for the custom little icon on the site's tab!-->
+  </head>
+  <body>
+    <!--NOTE!! Anything on this page you are MORE than free to change, move, & negate at your own discretion! this if your shrine, afterall! I still
+    hope you like it nonetheless!-->
+
+    <!-- the music player! it's all contained below the head but before the start of the main container, so it's easily removeable if you're not a fan of it! be sure to delete the corresponding CSS & JS for it, which is labeled in their respective files! -->
+    <div id="musicplayer">
+      <table class="controls">
+        <tr>
+          <td>
+            <div class="prev-track" onclick="prevTrack()">
+              <img
+                class="ctrlimg"
+                src="https://file.garden/Zztv0a9yEhr5pmEq/back.png"
+              />
+            </div>
+          </td>
+          <td>
+            <div class="playpause-track" onclick="playpauseTrack()">
+              <img
+                class="ctrlimg"
+                src="https://file.garden/Zztv0a9yEhr5pmEq/play.png"
+              />
+            </div>
+          </td>
+          <td>
+            <div class="next-track" onclick="nextTrack()">
+              <img
+                class="ctrlimg"
+                src="https://file.garden/Zztv0a9yEhr5pmEq/next.png"
+              />
+            </div>
+          </td>
+        </tr>
+      </table>
+
+      <div>
+        <marquee scrollamount="8" class="songtitle"></marquee>
+      </div>
+      <div class="seeking">
+        <div class="current-time">00:00</div>
+
+        <input
+          type="range"
+          min="1"
+          max="100"
+          value="0"
+          class="seek_slider"
+          onchange="seekTo()"
+        />
+
+        <div class="total-duration">0:00</div>
+      </div>
+      <audio id="music" src=""></audio>
+    </div>
+
+    <!-- this is the start of the letter I wrote! -->
+    <div class="tooltip">
+      <div class="popup" onclick="myFunction()">
+        <img
+          src="https://nogginzmart.discount/catbox%20aint%20working/fourswords/lettergraphic.png"
+        />
+        <span class="tooltip-text" style="top: 100%; height: 30px">
+          what's this?
+        </span>
+        <div class="popupletter" id="myPopup">
+          <h3>Dear Azure/Bebe,</h3>
+          <p>To put it simply, I hope you enjoy your Secret Shrine-ta gift!!</p>
+          <p>
+            I'm a big fan of this time of year, so when a friend told me of this
+            event I couldn't have been more excited to sign up! I also thought
+            it was pretty awesome to have received you since we're web
+            neighbors!!
+          </p>
+          <p>
+            When debating on which of the interests you provided I could make
+            the best shrine out of--I don't know if it's because of nostalgia or
+            it being familiar; initially I thought you just meant the GAME, but
+            when I saw you meant the manga of Four Swords I was intrigued!
+          </p>
+          <p>
+            I knew there was a Twilight Princess manga, so it wasn't out of the
+            realm of...existing, but it's so specific I thought it would be fun
+            to explore & make a neat shrine out of it for you!
+          </p>
+          <p>
+            I had heard of Four Swords before--I've even played it before,
+            though I was much younger. My uncle had a DSi & I'd played the game
+            once or twice on it. The concept is really cool but with such an
+            outrageous barrier of entry for things such as multiplayer.
+          </p>
+          <p>
+            Aah yes...everyone get your GBA's, DS's, & link cables to hopefully
+            have a persistent enough connection to play together!! Not to
+            mention a Gamecube for Four Swords Adventure!
+          </p>
+          <p>
+            I know there's a single player but LORD that just sounds like a
+            whole process to set up. Which I think is a contributing reason,
+            other than not being a huge, mainline entry, why it isn't mentioned
+            all that much when people discuss Zelda games. So color me surprised
+            that it has a manga!
+          </p>
+          <p>
+            I had read a bit of the Twilight Princess manga, which makes a lot
+            of sense to be made into a manga! Obviously there's the story but
+            there's so many characters, interesting contributing lore, & the
+            characterization of everyone adds to a good framework to work off of
+            to make a manga about it.
+          </p>
+          <p>
+            Since there's so much time between getting this assignment & turning
+            it in, I thought I'd read the Four Swords manga!
+          </p>
+          <p>
+            1.) out of sheer curiosity of what they could do with a pretty
+            straightforward Zelda plot &
+          </p>
+          <p>2.) why someone would feel so strongly towards it.</p>
+          <p>
+            Not to mention I wanted to do the shrine justice by understanding
+            what would make for a good Four Swords MANGA shrine! Call it
+            overkill, but if I'm going to give a gift to someone, I like to give
+            it my all!
+          </p>
+          <p>
+            The manga was very fun! I enjoyed the characterization of the Links
+            & I was worried that there could be a lack of conflict or draw along
+            the way, but it was like they were constantly going up against
+            something so it kept me pretty engaged!
+          </p>
+          <p>
+            I loved the antics between the Link's & how they actually grow over
+            the progression of the story. It's nothing monumental, but
+            definitely a fun romp & the art was lovely! I especially could see
+            people getting interested in it--especially with the anti hero that
+            is Shadow Link.
+          </p>
+          <p>
+            I'm sure if I ran in the right circles when I was younger this would
+            be the BOMB--for better or for worst LMAO.
+          </p>
+          <p>
+            I tried to use elements from the manga & the games! I watched a bits
+            & pieces of a Four Swords Adventure playthrough where they were
+            doing multiplayer so I could get an idea for aesthetics! Only so
+            much you can do with a black & white manga.
+          </p>
+          <p>
+            Plus, even if you don't keep it all or the formatting, I did lots of
+            research into the game & manga to get the best idea of giving you a
+            framework to work from! I know I struggle trying to figure out what
+            I'm even going to talk about on a page ENTIRELY about a thing, so I
+            figured I'd provide some blubs--I will also provide credits to
+            sources used in my research in the credit section at the bottom of
+            the shrine!
+          </p>
+          <p>
+            The credit section is entirely optional--at the end of the day this
+            will be yours, so do with it as you please!! Though I provided all
+            the sources I could remember that I used in the process of making
+            the shrine! I'm not stingy on credits myself, but I figured I'd have
+            them on here for you can make that decision for yourself!!
+          </p>
+          <p>
+            I also left a plethora, if not a bit excessive, of notes throughout
+            the HTML, CSS, & Javascript to make sure you knew what everything
+            did & how to edit at you see fit! I look forward to seeing what you
+            do with it, because I'm sure it'll look a lot better with someone
+            whose passionate about this!!
+          </p>
+          <p>
+            I really hope you do like the shrine, & working on this gave me a
+            greater appreciation for this game. Plus is got me to read something
+            new! Who knows, maybe I'll get around to emulating Four Swords on my
+            3DS to dabble around--see if I'll get farther than I did when I was
+            little!
+          </p>
+          <p>
+            I hope you have a happy holidays & an amazing new year!! <br />
+            Here's to an awesome 2027!!
+          </p>
+          <h3>Sincerely, Lee</h3>
+          <h3><a href="https://nogginzmart.discount/">nogginzmart</a></h3>
+        </div>
+      </div>
+    </div>
+    <script>
+      // the script that makes the letter work as a button!
+      function myFunction() {
+        var popup = document.getElementById("myPopup");
+        popup.classList.toggle("show");
+      }
+    </script>
+    <!-- this is the end of the letter I wrote! -->
+    <!-- I do hope I left enough notations in here for you to edit & add as you please! if you ever do have trouble or any inquiries, please feel free to reach out!
+     I would be delighted to help you out!-->
+
+    <div class="container">
+      <!-- I usually make this an image, but you can use text, also! -->
+      <!-- The tooltip is the text that pops up when you hover over the logo! you can change what the text says in the tooltip-text area!-->
+      <header id="header">
+        <center>
+          <div class="tooltip">
+            <img
+              src="https://nogginzmart.discount/catbox%20aint%20working/fourswords/fourswordslogo.png"
+            />
+            <span class="tooltip-text">
+              did you know there's a manga of it?
+            </span>
+          </div>
+        </center>
+      </header>
+
+      <!-- this will be the navigation bar for this page! you can add what links you'd like, but I included some basic ones to give you some ideas! -->
+      <section class="full">
+        <nav>
+          <a href="">home</a>
+          <a href="">about</a>
+          <a href="">site map</a>
+        </nav>
+      </section>
+
+      <!-- OML finding graphics & stuff for this game is legit torture--I've resorted to making some of my own. The first blinkie is mine, but feel free to use it!-->
+      <!-- I apologize if this is lackluster, I was legit pulling teeth trying to find some nice graphics-->
+      <section class="smaller">
+        <img
+          src="https://nogginzmart.discount/catbox%20aint%20working/fourswords/blinkie-four-swords-adventure.gif"
+        />
+        <img
+          src="https://nogginzmart.discount/catbox%20aint%20working/fourswords/gamecube.webp"
+        />
+        <img
+          src="https://nogginzmart.discount/catbox%20aint%20working/fourswords/b0bbf8f55fb1c16c2ad951a086c8ea4a.jpg"
+        />
+        <img
+          src="https://nogginzmart.discount/catbox%20aint%20working/fourswords/linkcrossformation.png"
+        />
+        <img
+          src="https://nogginzmart.discount/catbox%20aint%20working/fourswords/mangalinks.png"
+        />
+        <img
+          src="https://nogginzmart.discount/catbox%20aint%20working/fourswords/linksgame.png"
+        />
+        <img
+          src="https://nogginzmart.discount/catbox%20aint%20working/fourswords/02638458557636934a56843fcc081eea.jpg"
+        />
+      </section>
+
+      <section class="large">
+        <h1>Four Swords Adventure Manga Shine</h1>
+        <h2>
+          <img
+            src="https://nogginzmart.discount/catbox%20aint%20working/fourswords/blinkie-ready-for-an-adventure.gif"
+            width="250px"
+          />
+          <img
+            src="https://nogginzmart.discount/catbox%20aint%20working/fourswords/greenlinkrun.gif"
+            width="40px"
+          />
+          <img
+            src="https://nogginzmart.discount/catbox%20aint%20working/fourswords/bluelinkrun.gif"
+            width="40px"
+          />
+          <img
+            src="https://nogginzmart.discount/catbox%20aint%20working/fourswords/redlinkrun.gif"
+            width="40px"
+          />
+          <img
+            src="https://nogginzmart.discount/catbox%20aint%20working/fourswords/purplelinkrun.gif"
+            width="40px"
+          />
+          <img
+            src="https://nogginzmart.discount/catbox%20aint%20working/fourswords/blinkie-ready-for-an-adventure.gif"
+            width="250px"
+          />
+        </h2>
+        <h1></h1>
+        <center>
+          <u><h3>What is 'Four Swords Adventure'?</h3></u>
+        </center>
+        <p>
+          <b>The Legend of Zelda: Four Swords Adventure</b> is a 2004 single &
+          multiplayer action adventure game for the Nintentdo Gamecube with
+          additional, multiplayer functionality through the Nintendo Gameboy
+          Advance. It is the eleventh main installment to The Legend of Zelda
+          series. According to the Fandom Zelda Wiki, it is the only mainline
+          Zelda game,as of now, that involves multiplayer elements into its main
+          campaign. During the single player campaign, however, you can control
+          the multiple Links to solve different puzzles, enter different areas,
+          & use unique mechanics such as formations. The mechanics, music, &
+          setting are heavily inspired by <b>A Link to The Past</b>
+        </p>
+        <h1></h1>
+        <center>
+          <u><h3>the story</h3></u>
+        </center>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque
+          faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi
+          pretium tellus duis convallis. Tempus leo eu aenean sed diam urna
+          tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas.
+          Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut
+          hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent
+          per conubia nostra inceptos himenaeos. Lorem ipsum dolor sit amet
+          consectetur adipiscing elit. Quisque faucibus ex sapien vitae
+          pellentesque sem placerat. In id cursus mi pretium tellus duis
+          convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus
+          fringilla lacus nec metus bibendum egestas. Iaculis massa nisl
+          malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class
+          aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos
+          himenaeos.
+        </p>
+        <h1></h1>
+        <center>
+          <u><h3>what about the manga?</h3></u>
+        </center>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque
+          faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi
+          pretium tellus duis convallis. Tempus leo eu aenean sed diam urna
+          tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas.
+          Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut
+          hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent
+          per conubia nostra inceptos himenaeos. Lorem ipsum dolor sit amet
+          consectetur adipiscing elit. Quisque faucibus ex sapien vitae
+          pellentesque sem placerat. In id cursus mi pretium tellus duis
+          convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus
+          fringilla lacus nec metus bibendum egestas. Iaculis massa nisl
+          malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class
+          aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos
+          himenaeos.
+        </p>
+        <h1></h1>
+        <center>
+          <u><h3>what makes the manga DIFFERENT?</h3></u>
+        </center>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque
+          faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi
+          pretium tellus duis convallis. Tempus leo eu aenean sed diam urna
+          tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas.
+          Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut
+          hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent
+          per conubia nostra inceptos himenaeos. Lorem ipsum dolor sit amet
+          consectetur adipiscing elit. Quisque faucibus ex sapien vitae
+          pellentesque sem placerat. In id cursus mi pretium tellus duis
+          convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus
+          fringilla lacus nec metus bibendum egestas. Iaculis massa nisl
+          malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class
+          aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos
+          himenaeos.
+        </p>
+        <h1></h1>
+        <center>
+          <u><h3>why YOU should check it out</h3></u>
+        </center>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque
+          faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi
+          pretium tellus duis convallis. Tempus leo eu aenean sed diam urna
+          tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas.
+          Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut
+          hendrerit semper vel class aptent taciti sociosqu.
+        </p>
+      </section>
+
+      <!-- the start of the character selector! -->
+      <section class="half">
+        <!-- if you want to delete the selector, start deleting from here! -->
+        <div class="selector">
+          <h1>SELECT YOUR CHARACTER</h1>
+
+          <div class="character-display">
+            <button id="prev" style="transform: rotate(270deg)">
+              <img
+                src="https://nogginzmart.discount/catbox%20aint%20working/fourswords/headingupforcegem.gif"
+              />
+            </button>
+
+            <div class="character">
+              <br />
+              <center>
+                <img
+                  id="character-img"
+                  src="https://nogginzmart.discount/catbox%20aint%20working/fourswords/greenlink(manga).webp"
+                />
+              </center>
+
+              <!-- you're going to want to make sure this coincides with what you put for the first entry on the JS here--because when the page initially loads it'll show whatever you put in here before you click to another character. -->
+              <h2 id="character-name">GREEN</h2>
+
+              <center>
+                <p id="character-description">
+                  The courageous & determined---trying to hold everyone together
+                </p>
+              </center>
+            </div>
+
+            <button id="next" style="transform: rotate(-270deg)">
+              <img
+                src="https://nogginzmart.discount/catbox%20aint%20working/fourswords/headingupforcegem.gif"
+              />
+            </button>
+          </div>
+          <!-- this should also match what your JS says! or else it'll just look weird lol-->
+          <center>
+            <p id="character-number">01 / 06</p>
+          </center>
+        </div>
+      </section>
+
+      <section class="half">
+        <h2>
+          Character<br />
+          Analysis/Headcanons
+        </h2>
+        <h1></h1>
+        <center>
+          <u><h2>Link</h2></u>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque
+            faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi
+            pretium tellus duis convallis.
+          </p>
+        </center>
+        <h1></h1>
+        <center>
+          <u><h2>Green</h2></u>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque
+            faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi
+            pretium tellus duis convallis.
+          </p>
+        </center>
+        <h1></h1>
+        <center>
+          <u><h2>Blue</h2></u>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque
+            faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi
+            pretium tellus duis convallis.
+          </p>
+        </center>
+        <h1></h1>
+        <center>
+          <u><h2>Red</h2></u>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque
+            faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi
+            pretium tellus duis convallis.
+          </p>
+        </center>
+        <h1></h1>
+        <center>
+          <u><h2>Vio</h2></u>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque
+            faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi
+            pretium tellus duis convallis.
+          </p>
+        </center>
+        <h1></h1>
+        <center>
+          <u><h2>Shadow Link</h2></u>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque
+            faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi
+            pretium tellus duis convallis.
+          </p>
+        </center>
+      </section>
+    </div>
+
+    <!-- wholly optional credits section! just in case you wanted to use them in your research since I was STRUGGLING to find stuff for the manga (including assets),
+     so this'll be a great headstart!!-->
+    <center>
+      <footer>
+        <h1>CREDITS</h1>
+        <span>
+          shrine template organized by
+          <a href="https://nogginzmart.discount/" target="_blank">nogginzmart</a
+          ><br />
+          <a href="https://ribo.zone/free/layouts/" target="_blank"
+            >layout by ribo.zone</a
+          ><br />
+          audio player by
+          <a href="https://monsieurdoll.neocities.org/" target="_blank"
+            >monsieurdoll</a
+          ><br />
+          the various sprites used were resourced from<br />
+          <a
+            href="https://www.spriters-resource.com/gamecube/legendofzeldafourswordsadventures/"
+            target="_blank"
+            >Spriters Recourse</a
+          >,<a
+            href="https://www.zeldadungeon.net/wiki/Category:Four_Swords_Adventures_Sprite_Files"
+            target="_blank"
+          >
+            Zelda Dungeon Wiki</a
+          >,
+          <a
+            href="https://zeldawiki.wiki/wiki/Category:Four_Swords_Sprites>"
+            target="_blank"
+            >The Zelda Wiki</a
+          ><br />
+          source(s) used for informational sections of the site are <br /><a
+            href="https://zelda.fandom.com/wiki/The_Legend_of_Zelda:_Four_Swords_Adventures"
+            target="_blank"
+            >Fandom Zelda Wiki</a
+          ><br />
+          <a href="https://secretshrineta.neocities.org/" target="_blank">
+            <img
+              src="https://nogginzmart.discount/catbox%20aint%20working/fourswords/blinkie-secret-shine-ta.gif"
+            />
+          </a>
+        </span>
+      </footer>
+
+      <!-- the short cut back up top! you can change how it looks but I thought incorporating the force gem would be cool!-->
+      <div class="tooltip">
+        <div class="headup">
+          <a href="#header">
+            <img
+              src="https://nogginzmart.discount/catbox%20aint%20working/fourswords/headingupforcegem.gif"
+            />
+          </a>
+          <span class="tooltip-text"> heading up? </span>
+        </div>
+      </div>
+    </center>
+    <script src="fourswords.js"></script>
+    <!--this is how all the javascript functions work! you can put them in the HTML file yourself if you'd prefer!-->
+  </body>
+</html>

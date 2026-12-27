@@ -1,0 +1,582 @@
+/* Welcome to the start of your shine CSS! */
+
+/* These are custom fonts taken from zeldauniverse.net! There they have different Zelda fonts from the different games!
+These two restively were used in Four Swords Adventure! */
+
+@font-face {
+  font-family: "ReggaeOne";
+  src: url("https://nogginzmart.discount/catbox%20aint%20working/fourswords/ReggaeOne-Regular.ttf");
+}
+
+@font-face {
+  font-family: "RockNRollOne";
+  src: url("https://nogginzmart.discount/catbox%20aint%20working/fourswords/RocknRollOne-Regular.ttf");
+}
+
+/* this is the basis for your main colors of the container! (with some text customization) */
+:root {
+  --text: white;
+  --border: #b6820b;
+  --accent: #ffce09;
+  --bg: #332505;
+  --gradientTop: #83b773;
+  --gradientBottom: #1b3e0a;
+  a:link {
+    color: #ffc234;
+  }
+}
+header {
+  background: url("https://nogginzmart.discount/catbox%20aint%20working/fourswords/linkbanner2.jpg");
+}
+
+/* the first part of this is detailing your main font! */
+/* the custom fonts will be properly labeled--you can be rid of them or add a new one(s) at your own discretion! */
+body {
+  font-family: "RockNRollOne", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  color: var(--text);
+
+  /* where you can customize the background of the site! */
+  background-color: var(--gradientTop);
+  background-image: url("https://nogginzmart.discount/catbox%20aint%20working/fourswords/background.jpg");
+  background-size: 100%;
+  background-position:
+    0 0,
+    0 0,
+    10px 18px,
+    10px 18px,
+    0 0,
+    10px 18px;
+  background-attachment: fixed;
+}
+
+/* This is the main content area! */
+.container {
+  max-width: 1150px;
+  margin: 5vw auto 12px auto;
+  border: 20px ridge var(--border);
+  outline-offset: 4px;
+  border-radius: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 5px;
+  gap: 5px;
+
+  /* container background pattern */
+  background-color: var(--bg);
+}
+/* these control the column widths */
+/* you can always add more if you're looking for a specific shape to a section of the shrine!*/
+.small {
+  flex: 1 1 15%;
+}
+.large {
+  flex: 1 1 70%;
+}
+.full {
+  flex: 1 1 100%;
+}
+.half {
+  flex: 1 1 45%;
+}
+.smaller {
+  flex: 1 1 5%;
+}
+
+.smaller img{
+  width: 100%;
+}
+
+/* self explanatory--the header is indeed the header. Though to customize the background of the header you'll 
+need to go back up top! */
+header {
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 220px;
+  border: 2px ridge var(--border);
+  border-radius: 5px;
+  position: relative;
+}
+
+/* this is now the logo pops out when you hover over it! */
+header img:hover {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 8px rgb(255, 249, 163))
+    drop-shadow(0 0 15px rgb(255, 225, 0));
+}
+
+header img {
+  transition: transform 250ms;
+  height: 220px;
+  filter: drop-shadow(0 0 6px rgb(255, 249, 163))
+    drop-shadow(0 0 12px rgb(255, 225, 0));
+}
+
+/* this is the dad to all the columns! want to change the aesthetics of the columns? start here! */
+section {
+  border: 2px ridge var(--border);
+  border-radius: 5px;
+  background: linear-gradient(var(--gradientTop), var(--gradientBottom));
+  padding: 5px;
+  overflow: hidden;
+  list-style-image: url("https://files.catbox.moe/w34wic.webp");
+}
+
+/* this is where the nav under the header is customized! */
+nav {
+  height: 35px;
+  font-family: "ReggaeOne", sans-serif;
+  text-transform: uppercase;
+  justify-content: center;
+  display: flex;
+  text-align: center;
+  letter-spacing: 2px;
+}
+
+nav a {
+  padding-top: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+/* for the credit section at the veeery bottom of the shrine!--you can change the customization but be sure to keep the credits to everyone! 
+crediting me is optional */
+footer {
+  font-family: "RockNRollOne", sans-serif;
+  border: 5px ridge var(--border);
+  background: linear-gradient(var(--gradientTop), var(--gradientBottom));
+  text-align: center;
+  padding: 5px;
+  margin-bottom: 5vw;
+  font-size: 0.8rem;
+  width: 500px;
+}
+footer a {
+  text-decoration: none;
+}
+
+/* starting here is all the font size stylizations! for the bigger styles I used the more fancy font from the game! */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 5px;
+  line-height: 1.2;
+}
+h1 {
+  font-family: "ReggaeOne", sans-serif;
+  font-size: 1.4rem;
+  letter-spacing: 2px;
+  font-weight: normal;
+  text-align: center;
+  border-bottom: 2px ridge var(--border);
+  padding-bottom: 5px;
+}
+h2 {
+  font-family: "ReggaeOne", sans-serif;
+  font-size: 1.1rem;
+  font-weight: normal;
+  text-align: center;
+}
+h3 {
+  font-family: "ReggaeOne", sans-serif;
+  font-size: 1rem;
+}
+h4 {
+  font-family: "ReggaeOne", sans-serif;
+  font-size: 0.9rem;
+  color: var(--accent);
+  padding-left: 12px;
+}
+
+p {
+  font-size: 0.8rem;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+/* how when hovering over the links they pop up! */
+a {
+  transition: transform 250ms;
+}
+a:hover,
+a:focus {
+  transform: scale(1.2);
+}
+a:visited {
+  color: var(--accent);
+}
+
+/* this is for when you hover over things, such as the characters in the selector or the header, & a cute text box comes up! I think it's cool! */
+.tooltip {
+  position: relative;
+  display: inline-block;
+}
+
+/* the reason for the transparent background with the blue outline for the text is because that's how the text boxes are like in the game! especially on the individual screens for those that are also playing on their GBA's in multiplayer!! I thought it would be a cool nod, though you're more than free to change that up for accessbility! */
+.tooltip-text {
+  font-family: "RockNRollOne", sans-serif;
+  visibility: hidden;
+  background-color: transparent;
+  color: #fff;
+  padding: 5px 8px;
+  border-radius: 4px;
+  border: 10px ridge;
+  text-shadow:
+    -1px -1px 0 rgb(41, 17, 255),
+    1px -1px 0 rgb(41, 17, 255),
+    -1px 1px 0 rgb(41, 17, 255),
+    1px 1px 0 rgb(41, 17, 255);
+  position: absolute;
+  bottom: 110%; /* above the image */
+  left: 50%;
+  z-index: 999999999;
+  font-size: 0.9rem;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  text-align: center;
+}
+
+.tooltip:hover .tooltip-text {
+  visibility: visible;
+}
+
+/* self explanatory--the thing on the bottom right of the screen where you can head back up without scrolling! */
+.headup {
+  margin-bottom: 8px;
+  width: 60px;
+  position: fixed;
+  bottom: 0;
+  right: 3%;
+  font:
+    bold 20px "ReggaeOne",
+    sans-serif;
+  text-align: center;
+  padding-top: 5px;
+}
+
+.headup img {
+  width: 60px;
+}
+
+/* thought this would look cool! */
+.headup img:hover {
+  filter: drop-shadow(0 0 6px rgb(255, 249, 163))
+    drop-shadow(0 0 12px rgb(255, 225, 0));
+}
+
+/* this is all for the character selector! I thought it'd be a cool, bite-sized way to learn about the different characters in the manga since
+they add so much characterization compared to the game! */
+.selector {
+  width: 92%;
+  height: 650px;
+  max-width: none;
+  margin: 0;
+  padding: 12px;
+  background: #202039;
+  border: 10px inset;
+  border-color: rgb(55, 39, 2);
+  background: linear-gradient(#1b1403, #503a08);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.character-display {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.character {
+  flex: 1;
+  min-width: 0;
+}
+
+.character img {
+  width: 100%;
+  max-width: 500px;
+  height: 300px;
+  object-fit: contain;
+}
+
+/* the button that takes you from one character to another! */
+button {
+  background: transparent;
+  border: none;
+  padding: 12px;
+  font-size: 22px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+button:hover {
+  filter: drop-shadow(0 0 6px rgb(255, 249, 163))
+    drop-shadow(0 0 12px rgb(255, 225, 0));
+}
+
+#character-name {
+  margin: 5px 0;
+  letter-spacing: 3px;
+  color: #fff828;
+}
+
+#character-description {
+  margin: 5px 0;
+}
+
+#character-number {
+  margin: 8px 0 0;
+  color: #aaa;
+  letter-spacing: 3px;
+}
+
+/* wow I wonder if it's a music player LOL */
+/* it looks a little complicated but just fiddle around with colors & stuff & see what changes--that's what I do LOL */
+#musicplayer {
+  z-index: 99999;
+  font-family: "ReggaeOne", sans-serif;
+  font-weight: bold;
+  height: 40px;
+  width: 100%;
+  left: 0;
+  top: 0;
+  position: fixed;
+  margin-bottom: 20px;
+  display: flex;
+  background: linear-gradient(
+    180deg,
+    rgb(255, 182, 12) 0%,
+    rgb(255, 222, 10) 45%,
+    rgb(149, 107, 10) 47%,
+    rgb(132, 79, 11) 60%,
+    rgb(71, 39, 7) 100%
+  );
+  border: ridge 2px rgb(125, 73, 0); /* border around player */
+  outline: solid 2px rgb(71, 34, 4);
+  box-shadow:
+    inset 13px 0px 6px -10px rgb(66 66 66 / 20%),
+    inset -13px 0px 6px -10px rgb(66 66 66 / 56%),
+    inset 0px 13px 6px -10px #fec11a,
+    inset 0px -13px 6px -10px rgb(66 66 66 / 38%);
+}
+
+.songtitle {
+  display: block;
+  padding: 2px; /* padding around song title */
+  font-family: "ReggaeOne", sans-serif;
+  margin-top: 4px;
+  margin-right: 5px;
+  font-size: 15px;
+  color: black;
+  letter-spacing: 1px;
+
+  background: white; /* background of song title */
+  border: gray inset 1px;
+  border-radius: 6px;
+  box-shadow:
+    inset 13px 0px 6px -10px rgba(251, 172, 25, 0.2),
+    inset -13px 0px 6px -10px rgb(66 66 66 / 56%),
+    inset 0px 13px 6px -10px #ffffff,
+    inset 0px -13px 6px -10px rgb(66 66 66 / 38%);
+}
+
+.controls {
+  font-size: 12px; /* size of controls */
+  text-align: center;
+  width: 100px;
+  height: 20px;
+  filter: drop-shadow(2px 0 0 white) drop-shadow(0 2px 0 white)
+    drop-shadow(-2px 0 0 white) drop-shadow(0 -2px 0 white)
+    drop-shadow(-0.5px 0.5px 0 black) drop-shadow(0 0.5px 0 black)
+    drop-shadow(0 0.5px 0 black) drop-shadow(0 0.5px 0.5px black)
+    drop-shadow(0 0.5px black) drop-shadow(0.5px 0.5px 0 black)
+    drop-shadow(0.5px 0.5px 0 black);
+}
+
+.controls td {
+  padding-top: 5px; /* padding around controls */
+}
+
+.seeking {
+  width: 75%;
+  background: transparent; /* background color of seeking bar */
+  display: flex;
+  justify-content: space-evenly;
+  padding: 7px; /* padding around seeking bar */
+}
+
+.current-time {
+  padding-right: 5px;
+  margin-right: 3px;
+  color: black;
+  filter: drop-shadow(2px 0 0 white) drop-shadow(0 2px 0 white)
+    drop-shadow(-2px 0 0 white) drop-shadow(0 -2px 0 white)
+    drop-shadow(-0.5px 0.5px 0 black) drop-shadow(0 0.5px 0 black)
+    drop-shadow(0 0.5px 0 black) drop-shadow(0 0.5px 0.5px black)
+    drop-shadow(0 0.5px black) drop-shadow(0.5px 0.5px 0 black)
+    drop-shadow(0.5px 0.5px 0 black);
+}
+
+.total-duration {
+  padding-left: 5px;
+  color: black;
+  filter: drop-shadow(2px 0 0 white) drop-shadow(0 2px 0 white)
+    drop-shadow(-2px 0 0 white) drop-shadow(0 -2px 0 white)
+    drop-shadow(-0.5px 0.5px 0 black) drop-shadow(0 0.5px 0 black)
+    drop-shadow(0 0.5px 0 black) drop-shadow(0 0.5px 0.5px black)
+    drop-shadow(0 0.5px black) drop-shadow(0.5px 0.5px 0 black)
+    drop-shadow(0.5px 0.5px 0 black);
+}
+.ctrlimg {
+  height: 20px;
+  width: 20px;
+}
+.ctrlimg:hover {
+  cursor: pointer;
+}
+
+input[type="range"] {
+  width: 100%;
+  background: transparent;
+}
+
+input[type="range"]:focus {
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 6px; /* thickness of seeking track */
+  cursor: help;
+  border-radius: 6px;
+  background: black; /* color of seeking track */
+  border: 1px white solid;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  height: 30px; /* height of seeking square */
+  width: 20px; /* width of seeking square */
+  background-image: url("https://file.garden/Zztv0a9yEhr5pmEq/tumblr_40786d3985453eb5412348aad980ac51_3a9a1088_1280%20(1).gif"); /* image of  seeking square */
+  background-size: 25px;
+  -webkit-appearance: none;
+  margin-top: -10px;
+}
+
+input[type="range"].volume_slider::-webkit-slider-runnable-track {
+  background: white; /* color of volume seeking track */
+  filter: drop-shadow(-0.5px 0.5px 0 black) drop-shadow(0 0.5px 0 black)
+    drop-shadow(0 0.5px 0 black) drop-shadow(0 0.5px 0.5px black)
+    drop-shadow(0 0.5px black) drop-shadow(0.5px 0.5px 0 black)
+    drop-shadow(0.5px 0.5px 0 black); /* outline of volume seeking track */
+}
+
+input[type="range"].volume_slider::-webkit-slider-thumb {
+  background-image: url(https://file.garden/Zztv0a9yEhr5pmEq/798d7d72_original.png); /* image of volume seeking square */
+  background-size: 20px;
+  height: 20px; /* height of volume seeking square */
+  width: 20px;
+  margin-top: -8px;
+}
+
+.slider_container {
+  width: 15%; /* width of volume seeker */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* the beginning of the letter customization! */
+.popup {
+  z-index: 50000000;
+  position: fixed;
+  display: inline-block;
+  cursor: pointer;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  left: 2%;
+  top: 10%;
+  transition: transform 250ms;
+}
+
+.popup img {
+  width: 100px;
+}
+
+.popup img:hover {
+  transform: rotate(10deg);
+}
+
+.popup .popupletter {
+  visibility: hidden;
+  width: 700px;
+  height: 500px;
+  background-image: url("https://nogginzmart.discount/catbox%20aint%20working/fourswords/letterpage.jpg");
+  border-radius: 10px;
+  color: #000000;
+  border-radius: 6px;
+  padding: 25px;
+  z-index: 900000000000;
+  left: 30%;
+  overflow-y: scroll;
+  position: fixed;
+
+
+  &::-webkit-scrollbar {
+    width: 0.5em;
+    height: 0.5em;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+  }
+}
+
+.popup .popupletter a{
+  color: rgb(7, 53, 7);
+
+}
+
+.popup .popupletter p{
+  font-family: "ReggaeOne", sans-serif;
+  padding-top: 2px;
+  padding-left: 10px;
+}
+
+.popup .show {
+  visibility: visible;
+  -webkit-animation: fadeIn 1s;
+  animation: fadeIn 1s;
+}
+
+@-webkit-keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+/* the end of the letter customization! */
