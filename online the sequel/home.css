@@ -399,7 +399,7 @@ you want something different! */
 
 .box3 {
   background-color: #3b3533;
-  border: 1px solid #ffffff;
+  border: 3px solid #000000;
   padding: 10px;
   width: 520px;
   height: 320px;
@@ -846,7 +846,7 @@ progress::-moz-progress-bar {
 }
 
 .month {
-  background: #8b0909;
+  background: #36495d;
   border-bottom: 3px solid #000000;
   border-top: 3px solid #000000;
   font-size: 35px;
